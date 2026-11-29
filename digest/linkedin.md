@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 28 November 2026. 13 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 29 November 2026. 12 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -57,23 +57,7 @@ https://www.therecursive.com/nextesy-swiss-ai-startup-with-balkan-roots-raises-e
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. Round — published 27 November
-
-```
-🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians
-
-🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians Dealroom The round is reported at $599.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $599.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 3. General — published 27 November
+## 2. General — published 27 November
 
 ```
 🇨🇭 Mobile energy startup emost secures two SECO contracts worth CHF 10...
@@ -89,7 +73,7 @@ https://www.startupticker.ch/en/news/mobile-energy-startup-emost-secures-two-sec
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/emost_systems.png
 
-## 4. Research — published 27 November
+## 3. Research — published 27 November
 
 ```
 🇨🇭 When moving in a crowd, peripheral vision takes over
@@ -102,6 +86,22 @@ Why it matters:
 🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
 https://actu.epfl.ch/news/when-moving-in-a-crowd-peripheral-vision-takes-o-2
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 4. Round — published 27 November
+
+```
+🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians
+
+Dealroom covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $599.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $599.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
@@ -126,7 +126,7 @@ https://www.startupticker.ch/en/news/investoren-verbaende-und-kantone-wollen-pen
 ```
 🇨🇭 Cleantech macht das Rennen beim Swiss Technology Award
 
-🇨🇭 Cleantech macht das Rennen beim Swiss Technology Award Startupticker.ch
+🇨🇭 Die Gewinnerinnen und Gewinner des diesjährigen Swiss Technology Award stehen fest. Die Auszeichnung ging an BTRY in der Kategorie Inventors, an Voltiris in der Kategorie Start-ups (Rising Stars) sowie an die Sefar Group in der Kategorie Industry Innovation.
 
 Why it matters:
 📈 Energy and climate hardware is moving from subsidy toward genuine demand.
@@ -233,20 +233,4 @@ Why it matters:
 https://www.startupticker.ch/en/news/experienced-hands-for-supporters-in-the-swiss-startup-ecosystems
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Supporter_experts_people.png
-
-## 13. General — published 18 November
-
-```
-🇨🇭 Smeetz closes CHF 5.5 million Series A2 and turns profitable
-
-🇨🇭 Smeetz, the Swiss ticketing and dynamic pricing platform for leisure attractions, has closed a CHF 5.5 million Series A2 round led by Zurich-based QBIT Capital. The round is reported at CHF 5.5 m.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 5.5 m.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/smeetz-closes-chf-5-5-million-series-a2-and-turns-profitable
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/pexels-alessio-cesario-975080-1906839.jpg
 
