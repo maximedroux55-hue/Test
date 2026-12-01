@@ -1,5 +1,5 @@
 # Swiss DeepTech news digest
-_Generated 30 November 2026, covering the last 14 days. 32 stories._
+_Generated 01 December 2026, covering the last 14 days. 34 stories._
 
 1. **[GR3N closes a €15.5M Series B round](https://www.startupticker.ch/en/news/gr3n-closes-a-15-5m-series-b-round)**  
    startupticker.ch · sent in
@@ -25,43 +25,47 @@ _Generated 30 November 2026, covering the last 14 days. 32 stories._
    Startupticker · 26 Nov 2026 · relevance 17
 12. **[MicThera raises €4.75 Million to advance biologic for prostate cancer](https://www.startupticker.ch/en/news/micthera-raises-4-75-million-to-advance-biologic-for-prostate-cancer)**  
    Startupticker · 25 Nov 2026 · relevance 16
-13. **[White paper outlines opportunities for Swiss photonics sector - Optics.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOOExwSmgwTUY0Qkh2Z3RSdV9pOWxrWEdFOFZHMGsyOUJ4SHoyZ1YwSlRxcm01UDV2ekg1a21WSUlITnVfZFBIUmU4OURuak1RZlZlandRMnlRMk1EOVZNT0NaMndJazFwTmE5SjNpeFJnNGlWNVh5TW5jc3BxS2tLUXczZFB5alRtYl9DeW5n?oc=5)**  
+13. **[UHCS secures a substantial investment](https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment)**  
+   Startupticker · 01 Dec 2026 · relevance 15
+14. **[Visium raises $9 million to scale agentic AI across life sciences and specialty chemicals](https://www.startupticker.ch/en/news/visium-raises-9-million-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals)**  
+   Startupticker · 01 Dec 2026 · relevance 15
+15. **[White paper outlines opportunities for Swiss photonics sector - Optics.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOOExwSmgwTUY0Qkh2Z3RSdV9pOWxrWEdFOFZHMGsyOUJ4SHoyZ1YwSlRxcm01UDV2ekg1a21WSUlITnVfZFBIUmU4OURuak1RZlZlandRMnlRMk1EOVZNT0NaMndJazFwTmE5SjNpeFJnNGlWNVh5TW5jc3BxS2tLUXczZFB5alRtYl9DeW5n?oc=5)**  
    Optics.org · 19 Nov 2026 · relevance 14
-14. **[Nestlé Opens Deep Tech Center in Switzerland - Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjllZjExNUlhX04zZlJoaTcwdE9tZDJUSEZiTlFQNzZfUDJ2eERXWUx1NzhfZHgyNnd2UFFQVm5KdWNIX01tanloZ3ZTdTQ3QzhlUnpDeGppSlJYTGUwcmVGUkYzMTNqVU9nRFI2SV9OZEJlQ3Rqbl91WTN6QUhQYnV3VGtTUGVhTHA5QnZ3?oc=5)**  
-   Wisevoter · 25 Nov 2026 · relevance 13
-15. **[Anthropic Expands Zurich AI Research Hub at Fraumunsterpost Building Near ETH Zurich - CASRAI](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVA3MENlU3NCMVhvOGNOQ21MU3AyZjFocFY2S2kwRzM0RHgtcE50dC1fbzE1VmNxSmpsSUMwbFViN2RBdkZkM2htVVpOcDRHZzdHQWtuZzh5eDN6VV9JV1A0Y1dsNHlxaUlQcmpjTHlBU1VPNEQ5emh3MjVRTmpBdHZFSUNDRzBjVXZUNkwzYng2WlJncHdGZWRlQlZIV19C?oc=5)**  
-   CASRAI · 26 Nov 2026 · relevance 12
-16. **[EPFL and XPRIZE announce the launch of a new Innovation Hub](https://actu.epfl.ch/news/epfl-and-xprize-announce-the-launch-of-a-new-innov)**  
+16. **[Nestlé Opens Swiss Deep Tech Hub to Shrink Product Timelines and Factory Costs - ad-hoc-news.de](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVGdlYm9SNmY1TXJ6OUp3UVAzNzYtVTVMX2M4UjQwOVpOMVNTb3h5S01ncXEwQzNwdVVpYXZsdDRSU1oyNVhubUktQUZEMi0zclk1bF9SdFBLSk9rb1FKcWt5RDFxOFFiZXM5cFFUWld5VXpySHdocTAtVWlxM3NJNGRGbDBwU3BvTmx1TGNrUnJBTk9zSjg0bHJ0LWxGNU5WTGhNbHVuVzlqNDhsdWdtbWRzZ01EdWtOb1dpclp6Yi00RWtwM3Zrd2RaV3RFLXktRm0xclVoc0RRZlc2a0N3Z25FWUs?oc=5)**  
+   ad-hoc-news.de · 20 Nov 2026 · relevance 13
+17. **[Swiss Re Takes On EUR 6 Billion Pension Longevity Risk - Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkxmODBadWE4YnZIcTNOcWhPQjV1MGZ4TndvNmVTaGJKWkVJQ01WUXlDcVVXcjk4ek9VaTZnNERjQlkxazV6SzE4TG5pWWV2RVpzazM2bGxwODM2OUJhOFN4dFc2OW1yYl9FeFJPaWtCVVNncnJUeTl2UzlRTEZscHJuZ2xhOTh1Tnl0dXQwZU9oTE1vTTlkbg?oc=5)**  
+   Wisevoter · 01 Dec 2026 · relevance 12
+18. **[ETH Zurich Tests Wood for Satellites in Space - Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTZzVzBDY2Q0bjRoZlVreUp0azBxRlFhWHk4c0hHZVFOM2VZcmxjSWFQZ0l0NkpaNk5ib2ZCZDBYSHkwSmNDeFI3Wko3MHdjSXlORldObXJqQ0RHeElZWWd5R21FRkVlcURNLVktZlBCSndTVjNmTWJ6dURQS3RLYWg5empydw?oc=5)**  
+   Wisevoter · 30 Nov 2026 · relevance 12
+19. **[EPFL and XPRIZE announce the launch of a new Innovation Hub](https://actu.epfl.ch/news/epfl-and-xprize-announce-the-launch-of-a-new-innov)**  
    EPFL News · 25 Nov 2026 · relevance 12
-17. **[Minister Dr. Ajay Dharam Singh Invites Swiss Companies to Invest in Quantum City - The Hans India](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMU9MWndYQVc2LTIyX2gxMzAwb0JRN1JPQU5hYmVHNGhCRXRQbGhWOWFlQ3lZSlMtbU1wTThpck1rVFl0TW9jamdiYTFoUTFoZVlKZ0QzSlBoZkdLSUJwcTJTLUhES2VvMVZHVzFVR3hLbnczUW5RbHRfMjB1bFZRdU5DUDZ0YkZybDBqckVldXgwQmd5UDZFUXB5RFVGUjhUckhRM3dxeGZfa1JzaE9TU01hR0JqX1B6WDhRU1Yzdk96X1BKTXdfcFd3aFlBUHJEX2JKQtIB2gFBVV95cUxNOHdJX1dpTEF2TkNhSVFqOVAzUXBGTU96bWxhSDAxNEFET3Q2cnpIcEROVFZjV3dma19NblZEdWdyWnRKcFVYNURUR1JGRjFvTnI3NXdDZWJsamM4RVgycGwwZFhaYlk0TTZzWWNqYnNzUkpWMVJmSmhjZ3NGR1JkT01PYlY4Z2h1ckowbUFyNEJ1Si0tSW5jZDd2ZENzdzZQV2g5VHM0aGxqdmgwNGJRRW1mS2VES1hIejA4TXNpY3NUWDdSSnB4aExFSUhWcUxwMDVWeUtUTlhYQQ?oc=5)**  
+20. **[Minister Dr. Ajay Dharam Singh Invites Swiss Companies to Invest in Quantum City - The Hans India](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMU9MWndYQVc2LTIyX2gxMzAwb0JRN1JPQU5hYmVHNGhCRXRQbGhWOWFlQ3lZSlMtbU1wTThpck1rVFl0TW9jamdiYTFoUTFoZVlKZ0QzSlBoZkdLSUJwcTJTLUhES2VvMVZHVzFVR3hLbnczUW5RbHRfMjB1bFZRdU5DUDZ0YkZybDBqckVldXgwQmd5UDZFUXB5RFVGUjhUckhRM3dxeGZfa1JzaE9TU01hR0JqX1B6WDhRU1Yzdk96X1BKTXdfcFd3aFlBUHJEX2JKQtIB2gFBVV95cUxNOHdJX1dpTEF2TkNhSVFqOVAzUXBGTU96bWxhSDAxNEFET3Q2cnpIcEROVFZjV3dma19NblZEdWdyWnRKcFVYNURUR1JGRjFvTnI3NXdDZWJsamM4RVgycGwwZFhaYlk0TTZzWWNqYnNzUkpWMVJmSmhjZ3NGR1JkT01PYlY4Z2h1ckowbUFyNEJ1Si0tSW5jZDd2ZENzdzZQV2g5VHM0aGxqdmgwNGJRRW1mS2VES1hIejA4TXNpY3NUWDdSSnB4aExFSUhWcUxwMDVWeUtUTlhYQQ?oc=5)**  
    The Hans India · 25 Nov 2026 · relevance 12
-18. **[Swisscanto (LU) Equity Fund - Swisscanto (LU) Equity Fund Sustainable Healthy Longevity Fonds - Finanzen.net](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEVwWmduMnpuOFFDY1VZbnl3WmV2UndaSk1aUmZZZTNDNGo2UzFTbTB5UEN6LU40NUZvVUtYRmFtLXVvNzd5eUUzLUNlZ1pLSWRZN2dKbGFwUXpEbXphNDNjTUdpM25ycC0zY3RPcXM1UTA4bWNDV2RKV0t5UGRHLXNVTmpxSW5rYncxekp6RUpSR0dyeThUbTZ0QjZEYUkxaTRzZ2ZqTWI2aTdSbzMtVlBTb0w3QThmMVJBMEN3Z0lHYkE?oc=5)**  
-   Finanzen.net · 24 Nov 2026 · relevance 12
-19. **[In the age of AI, EPFL rethinks its study programmes](https://actu.epfl.ch/news/in-the-age-of-ai-epfl-rethinks-its-study-program-5)**  
+21. **[In the age of AI, EPFL rethinks its study programmes](https://actu.epfl.ch/news/in-the-age-of-ai-epfl-rethinks-its-study-program-5)**  
    EPFL News · 24 Nov 2026 · relevance 12
-20. **[Mobile energy startup emost secures two SECO contracts worth CHF 10 million](https://www.startupticker.ch/en/news/mobile-energy-startup-emost-secures-two-seco-contracts-worth-chf-10-million)**  
+22. **[Mobile energy startup emost secures two SECO contracts worth CHF 10 million](https://www.startupticker.ch/en/news/mobile-energy-startup-emost-secures-two-seco-contracts-worth-chf-10-million)**  
    Startupticker · 27 Nov 2026 · relevance 11
-21. **[Investoren, Verbände und Kantone wollen Pensionskassen zu VC-Investments motivieren](https://www.startupticker.ch/en/news/investoren-verbaende-und-kantone-wollen-pensionskassen-zu-vc-investments-motivieren)**  
+23. **[Investoren, Verbände und Kantone wollen Pensionskassen zu VC-Investments motivieren](https://www.startupticker.ch/en/news/investoren-verbaende-und-kantone-wollen-pensionskassen-zu-vc-investments-motivieren)**  
    Startupticker · 26 Nov 2026 · relevance 10
-22. **[Cleantech macht das Rennen beim Swiss Technology Award - Startupticker.ch](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3gwc19YQVBuSUNyQUV4Um5rMDBpc2Fwa21ya25RbExXcnNrTWVUWlNDVkVySWU2U0N5ejBaRnBXdXoxanU5MXNuOU5KamwzVl9LcmtWVzVLdU8tOGptSEVwa0dJMWNwU2VjS0lwb2FVMjBpWjJObG9Hc1pybnh0WEY5d1BIMW55bWtGUU1FLXJ4eE1DRklCbHhxWTlhQzNJMUln?oc=5)**  
+24. **[Cleantech macht das Rennen beim Swiss Technology Award - Startupticker.ch](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3gwc19YQVBuSUNyQUV4Um5rMDBpc2Fwa21ya25RbExXcnNrTWVUWlNDVkVySWU2U0N5ejBaRnBXdXoxanU5MXNuOU5KamwzVl9LcmtWVzVLdU8tOGptSEVwa0dJMWNwU2VjS0lwb2FVMjBpWjJObG9Hc1pybnh0WEY5d1BIMW55bWtGUU1FLXJ4eE1DRklCbHhxWTlhQzNJMUln?oc=5)**  
    Startupticker.ch · 26 Nov 2026 · relevance 10
-23. **[How proteins from viruses control genes](https://actu.epfl.ch/news/how-proteins-from-viruses-control-genes)**  
+25. **[How proteins from viruses control genes](https://actu.epfl.ch/news/how-proteins-from-viruses-control-genes)**  
    EPFL News · 23 Nov 2026 · relevance 10
-24. **[Inventsys will mit neuem Mehrheitsaktionär weiterwachsen](https://www.startupticker.ch/en/news/inventsys-will-mit-neuem-mehrheitsaktionaer-weiterwachsen)**  
+26. **[Quantencomputer: Schweizer Banken sind ungenügend vorbereitet - Nau](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMXpqMVpLdFdkLVdFMl8xbFI4RlhsVGxvazhiZTF0Ym1jaWhCUThZMl9TLXQ0SmVPcHk5b3oybEZxZjhYUkZjTDB4S1NlQmJKOEZUdi10ZVBLRkhqUzgxMW9ocmlvaHM1SGs3OEIyXzFLRWJHNFFUOElLcFRod0htcUM1UWJXUEw0UTJWRWpVUGVwWDBxVEFKWThVNmJ2Mm1wN0c3Y3JURQ?oc=5)**  
+   Nau · 22 Nov 2026 · relevance 10
+27. **[Blue-chip stocks shield the Swiss stock market from major losses - blue News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVpodU5qVEM2WDJxVkNUanUwOW8tY25Ed2ZWYzI5aWVuRmdraEhlbTBXOTYwZHFKdVFsdENieTQxQnFPSkswTnFNTjFVVDVSdXg2YV9KdXFvZmJXOWQ3TzdpQ21zRUZvMGpvbTVIdWFPMGpNSXc3WGJNOURoUEFkc25KY0ctOERJR3RVSW9BanNsbF9qWE1IalVtNXRjbDdMLVNBOUlGYXJaZw?oc=5)**  
+   blue News · 20 Nov 2026 · relevance 10
+28. **[Inventsys will mit neuem Mehrheitsaktionär weiterwachsen](https://www.startupticker.ch/en/news/inventsys-will-mit-neuem-mehrheitsaktionaer-weiterwachsen)**  
    Startupticker · 30 Nov 2026 · relevance 8
-25. **[Switzerland Says AI Agent Cyberattacks Breached Four of Five Targets - Startup Fortune](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2xOZ3h1bm9VNV8zWkNuaFZzQUtNM2NPLVdnYzF0RmdVVEVaRTJIcmhEOHZpNnNLTTNhNHBtTE14Mll3ak1Nc3ItRmFnTUs0NFl5MkE4Wll0MXNJRXlnSV9NSk9BOGczNlc0LWw4a1QtMk1NR3RTeGlCOU5iQ3Y1TVU0QkR4b3RtT0hVQ2VZcUVMalNCS2F6enF4MXM?oc=5)**  
+29. **[Switzerland Says AI Agent Cyberattacks Breached Four of Five Targets - Startup Fortune](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2xOZ3h1bm9VNV8zWkNuaFZzQUtNM2NPLVdnYzF0RmdVVEVaRTJIcmhEOHZpNnNLTTNhNHBtTE14Mll3ak1Nc3ItRmFnTUs0NFl5MkE4Wll0MXNJRXlnSV9NSk9BOGczNlc0LWw4a1QtMk1NR3RTeGlCOU5iQ3Y1TVU0QkR4b3RtT0hVQ2VZcUVMalNCS2F6enF4MXM?oc=5)**  
    Startup Fortune · 27 Nov 2026 · relevance 8
-26. **[Swiss researchers test phage hydrogel against resistant bacteria — News-Medical - UA.NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUkFQdGZjV0FLVHRsZ2dhdGFya1lSTnhsWnMzeTRFMm51Q3NwYWlCQ1RNR2sxQXFRWW5kN2VfamVuTUhSM2pFSGhPQ0hDWEtFQ2ZUblNZVmlndjNobjRXU1dtX0xOR2RtUk5GMTVVamJiOEY4NF9MWXpGM3VqOXk1MGRudkgybnI3N25tU25ZLVZCMnpzZ0pzenJyZ2t6c0kwenNGelJhdTl6VEN5Z1pDc09iZWRuUQ?oc=5)**  
-   UA.NEWS · 26 Nov 2026 · relevance 8
-27. **[Experienced hands for supporters in the Swiss startup ecosystems](https://www.startupticker.ch/en/news/experienced-hands-for-supporters-in-the-swiss-startup-ecosystems)**  
+30. **[Unlocking the secrets of Basel's biotech boom: What drives the region's success - Labiotech.eu](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZUzVLTkhKWGtXVC0xMExOMmFGQ21zLTFMY0gwdl9Wajk4cC1SWkR2Q1NtbEhWWVlCeFE0NTB1OGFSQ05EUUdGVDBiNUthT0ZXeE9pVDJWZHVkTDJiMUJTTWhB?oc=5)**  
+   Labiotech.eu · 24 Nov 2026 · relevance 8
+31. **[Experienced hands for supporters in the Swiss startup ecosystems](https://www.startupticker.ch/en/news/experienced-hands-for-supporters-in-the-swiss-startup-ecosystems)**  
    Startupticker · 19 Nov 2026 · relevance 8
-28. **[Parkinson's hallucinations linked to sleep-like brain waves](https://actu.epfl.ch/news/parkinson-s-hallucinations-linked-to-sleep-like-br)**  
+32. **[Parkinson's hallucinations linked to sleep-like brain waves](https://actu.epfl.ch/news/parkinson-s-hallucinations-linked-to-sleep-like-br)**  
    EPFL News · 18 Nov 2026 · relevance 8
-29. **[When moving in a crowd, peripheral vision takes over](https://actu.epfl.ch/news/when-moving-in-a-crowd-peripheral-vision-takes-o-2)**  
-   EPFL News · 27 Nov 2026 · relevance 6
-30. **[Une première installation Lightswing Solar raccordée à Lullier](https://www.startupticker.ch/en/news/une-premiere-installation-lightswing-solar-raccordee-a-lullier)**  
-   Startupticker · 16 Nov 2026 · relevance 6
-31. **[Graphenaton transitions to commercialization](https://www.startupticker.ch/en/news/graphenaton-transitions-to-commercialization)**  
+33. **[Fast eine Million von der Crowd für Longevity-Startup AYUN](https://www.startupticker.ch/en/news/fast-eine-million-von-der-crowd-fuer-longevity-startup-ayun)**  
+   Startupticker · 27 Nov 2026 · relevance 5
+34. **[Graphenaton transitions to commercialization](https://www.startupticker.ch/en/news/graphenaton-transitions-to-commercialization)**  
    Startupticker · 18 Nov 2026 · relevance 5
-32. **[Key milestones from biotechs advancing treatments across multiple indications](https://www.startupticker.ch/en/news/key-milestones-from-biotechs-advancing-treatments-across-multiple-indications)**  
-   Startupticker · 19 Nov 2026 · relevance 4
