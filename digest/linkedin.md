@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 01 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 03 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,23 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. General — published 01 December
+## 1. General — published 02 December
+
+```
+🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...
+
+Zug-based Berlin Heals Holding AG, a clinical-stage medtech company developing cardiac microcurrent therapy for patients with heart failure, has closed a $38 million (CHF 31.5 million) oversubscribed financing round. The round includes a strategic investment from Medtronic and existing investors. The round is reported at $38M.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $38M.
+🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
+🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
+
+https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BerlinHeals_CMIC.png
+
+## 2. General — published 01 December
 
 ```
 🇨🇭 UHCS secures a substantial investment
@@ -57,7 +73,7 @@ https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/UHCS%20symbolic%20picture.png
 
-## 2. General — published 01 December
+## 3. General — published 01 December
 
 ```
 🇨🇭 Neuchâtel Turns Watchmaking Precision into a Photonics Hub
@@ -73,7 +89,7 @@ https://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub
 ```
 🖼️ **Article image:** https://ggba.swiss/app/uploads/2026/12/Neuchatel_Photonics_vert_chateau_1180x811.jpg
 
-## 3. Launch — published 30 November
+## 4. Launch — published 30 November
 
 ```
 🇨🇭 EPFL Unveils Open-Source MatInvent Materials Tool
@@ -89,7 +105,7 @@ https://wisevoter.com/world/2026/11/30/epfl-matinvent-open-source-materials-disc
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 4. General — published 30 November
+## 5. General — published 30 November
 
 ```
 🇨🇭 ETH Zurich, Apple Build AI Navigation for Legged Robots
@@ -105,7 +121,7 @@ https://wisevoter.com/world/2026/11/30/eth-zurich-apple-ai-navigation-legged-rob
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 5. Round — published 27 November
+## 6. Round — published 27 November
 
 ```
 🇨🇭 Nextesy, Swiss AI Startup with Balkan Roots, Raises €9M Seed Led by...
@@ -121,7 +137,23 @@ https://www.therecursive.com/nextesy-swiss-ai-startup-with-balkan-roots-raises-e
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 6. General — published 27 November
+## 7. Round — published 27 November
+
+```
+🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians
+
+🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians Dealroom The round is reported at $599.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $599.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 8. General — published 27 November
 
 ```
 🇨🇭 Mobile energy startup emost secures two SECO contracts worth CHF 10...
@@ -137,55 +169,56 @@ https://www.startupticker.ch/en/news/mobile-energy-startup-emost-secures-two-sec
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/emost_systems.png
 
-## 7. Research — published 27 November
+## 9. General — published 27 November
 
 ```
-🇨🇭 When moving in a crowd, peripheral vision takes over
+🇨🇭 Fast eine Million von der Crowd für Longevity-Startup AYUN
 
-EPFL News covers the story in Sion. Swiss robotics and applied AI keep moving from demo to deployment.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://actu.epfl.ch/news/when-moving-in-a-crowd-peripheral-vision-takes-o-2
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 8. Round — published 27 November
-
-```
-🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians
-
-Dealroom covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $599.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $599.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 9. General — published 26 November
-
-```
-🇨🇭 Investoren, Verbände und Kantone wollen Pensionskassen zu...
-
-🇨🇭 Eine neue Initiative von Kantonen, Investoren, Deep Tech Nation Switzerland Foundation, economiesuisse und der Swiss Startup Association will Pensionskassen und Venture Capital näher zusammenbringen.
+Fast eine Million von der Crowd für Longevity-Startup AYUN Startupticker.ch
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.startupticker.ch/en/news/investoren-verbaende-und-kantone-wollen-pensionskassen-zu-vc-investments-motivieren
+https://www.startupticker.ch/en/news/fast-eine-million-von-der-crowd-fuer-longevity-startup-ayun
 ```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Wachstum4iStockGetty.jpg
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Crowdinvesting_Nov262.png
 
-## 10. Round — published 25 November
+## 10. Expansion — published 26 November
+
+```
+🇨🇭 Anthropic Expands Zurich AI Research Hub at Fraumunsterpost Building...
+
+CASRAI covers the story in Zurich. Swiss robotics and applied AI keep moving from demo to deployment.
+
+Why it matters:
+📈 Automation is shifting from pilots to real commercial operations.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://casrai.org/news/anthropic-expands-zurich-ai-research-office-fraumunsterpost-eth-zurich-2026
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 11. Grant — published 26 November
+
+```
+🇨🇭 Cleantech macht das Rennen beim Swiss Technology Award
+
+🇨🇭 Die Gewinnerinnen und Gewinner des diesjährigen Swiss Technology Award stehen fest. Die Auszeichnung ging an BTRY in der Kategorie Inventors, an Voltiris in der Kategorie Start-ups (Rising Stars) sowie an die Sefar Group in der Kategorie Industry Innovation.
+
+Why it matters:
+📈 Energy and climate hardware is moving from subsidy toward genuine demand.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
+
+https://www.technologyfund.ch/fileadmin/user_upload/presse/2019/2019.04.10_Swiss_Shrimp_im_Final_des_Swiss_Economic_Award.pdf
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/SwissTechnologyAward26.jpg
+🔗 **Links to the original source.**
+
+## 12. Round — published 25 November
 
 ```
 🇨🇭 Synature raises CHF 5M to build the listening layer for animals
@@ -201,7 +234,7 @@ https://www.startupticker.ch/en/news/synature-raises-chf-5m-led-by-anais-venture
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/SynatureGr%C3%BCnder.jpg
 
-## 11. Research — published 24 November
+## 13. Research — published 24 November
 
 ```
 🇨🇭 In the age of AI, EPFL rethinks its study programmes
@@ -217,7 +250,7 @@ https://actu.epfl.ch/news/in-the-age-of-ai-epfl-rethinks-its-study-program-5
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 12. Round — published 23 November
+## 14. Round — published 23 November
 
 ```
 🇨🇭 Surelio raises CHF 1M to secure AI agents
@@ -233,7 +266,7 @@ https://www.startupticker.ch/en/news/surelio-raises-chf-1m-to-secure-ai-agents
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Surelio%20Founders.png
 
-## 13. Research — published 23 November
+## 15. Research — published 23 November
 
 ```
 🇨🇭 How proteins from viruses control genes
@@ -246,38 +279,6 @@ Why it matters:
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
 https://actu.epfl.ch/news/how-proteins-from-viruses-control-genes
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 14. General — published 23 November
-
-```
-🇨🇭 Nestlé opens its Deep Tech Center
-
-Greater Geneva Bern area (GGBa) covers the story in Geneva. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://ggba.swiss/en/nestle-opens-its-deep-tech-center/
-```
-🖼️ **Article image:** https://ggba.swiss/app/uploads/2026/11/Nestle_Deep_Tech_Center_Orbe_1180x811.jpg
-
-## 15. General — published 22 November
-
-```
-🇨🇭 Quantencomputer: Schweizer Banken sind ungenügend vorbereitet
-
-Quantencomputer: Schweizer Banken sind ungenügend vorbereitet Nau
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.nau.ch/news/wirtschaft/quantencomputer-schweizer-banken-sind-ungenugend-vorbereitet-67204934
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
