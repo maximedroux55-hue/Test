@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 05 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 06 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,23 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Research — published 04 December
+## 1. Research — published 06 December
+
+```
+🇨🇭 AI agent profiles people from public web for $100, ETH Zurich study...
+
+AI agent profiles people from public web for $100, ETH Zurich study finds MLQ.ai The round is reported at $100,.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $100,.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://mlq.ai/news/ai-agent-profiles-people-from-public-web-for-100-eth-zurich-study-finds/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 2. Research — published 04 December
 
 ```
 🇨🇭 Spider webs inspire smarter sensors
@@ -57,7 +73,7 @@ https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. Research — published 03 December
+## 3. Research — published 03 December
 
 ```
 🇨🇭 Researchers at ETH Zurich trained AI to make a robotic hand with...
@@ -73,7 +89,7 @@ https://www.facebook.com/abscbnNEWS/videos/researchers-at-eth-zurich-trained-ai-
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 3. Research — published 03 December
+## 4. Research — published 03 December
 
 ```
 🇨🇭 With human help, AI solves an old computing challenge
@@ -89,7 +105,7 @@ https://actu.epfl.ch/news/with-human-help-ai-solves-an-old-computing-challen
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 4. Research — published 02 December
+## 5. Research — published 02 December
 
 ```
 🇨🇭 Can AI unlock the secrets of how cells organize themselves?
@@ -105,7 +121,23 @@ https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 5. General — published 01 December
+## 6. Partnership — published 02 December
+
+```
+🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...
+
+Startupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at $38M.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $38M.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BerlinHeals_CMIC.png
+
+## 7. General — published 01 December
 
 ```
 🇨🇭 UHCS secures a substantial investment
@@ -121,7 +153,7 @@ https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/UHCS%20symbolic%20picture.png
 
-## 6. General — published 01 December
+## 8. General — published 01 December
 
 ```
 🇨🇭 Neuchâtel Turns Watchmaking Precision into a Photonics Hub
@@ -137,7 +169,7 @@ https://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub
 ```
 🖼️ **Article image:** https://ggba.swiss/app/uploads/2026/12/Neuchatel_Photonics_vert_chateau_1180x811.jpg
 
-## 7. General — published 30 November
+## 9. General — published 30 November
 
 ```
 🇨🇭 Inventsys will mit neuem Mehrheitsaktionär weiterwachsen
@@ -153,39 +185,23 @@ https://www.startupticker.ch/en/news/inventsys-will-mit-neuem-mehrheitsaktionaer
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Inventsys.png
 
-## 8. Round — published 27 November
+## 10. Round — published 27 November
 
 ```
-🇨🇭 Nextesy, Swiss AI Startup with Balkan Roots, Raises €9M Seed Led by...
+🇨🇭 Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to...
 
-The Recursive covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at €9M.
+Tech Funding News covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $10.4M.
 
 Why it matters:
-💰 Capital keeps following Swiss deep science, this time at €9M.
+💰 Capital keeps following Swiss deep science, this time at $10.4M.
 🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
 🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
-https://www.therecursive.com/nextesy-swiss-ai-startup-with-balkan-roots-raises-eur9m-seed-led-by-swisscom-ventures/
+https://techfundingnews.com/swiss-ai-startup-nextesy-raises-10-4m-from-swisscom-ventures-to-automate-bookkeeping-for-smes/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 9. Round — published 27 November
-
-```
-🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians
-
-🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians Dealroom The round is reported at $599.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $599.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 10. General — published 27 November
+## 11. General — published 27 November
 
 ```
 🇨🇭 Mobile energy startup emost secures two SECO contracts worth CHF 10...
@@ -201,23 +217,39 @@ https://www.startupticker.ch/en/news/mobile-energy-startup-emost-secures-two-sec
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/emost_systems.png
 
-## 11. General — published 27 November
+## 12. Grant — published 27 November
 
 ```
-🇨🇭 Fast eine Million von der Crowd für Longevity-Startup AYUN
+🇨🇭 Spark Award 2026: Sharper images for diagnostics
 
-Fast eine Million von der Crowd für Longevity-Startup AYUN Startupticker.ch
+Spark Award 2026: Sharper images for diagnostics ETH Zürich
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.startupticker.ch/en/news/fast-eine-million-von-der-crowd-fuer-longevity-startup-ayun
+https://ethz.ch/en/news-and-events/eth-news/news/2026/11/spark-award-2026-sharper-images-for-diagnostics.html
 ```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Crowdinvesting_Nov262.png
+🖼️ **Article image:** none found, grab one from the article page.
 
-## 12. General — published 26 November
+## 13. Research — published 27 November
+
+```
+🇨🇭 When moving in a crowd, peripheral vision takes over
+
+EPFL News covers the story in Sion. Swiss robotics and applied AI keep moving from demo to deployment.
+
+Why it matters:
+📈 Automation is shifting from pilots to real commercial operations.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://actu.epfl.ch/news/when-moving-in-a-crowd-peripheral-vision-takes-o-2
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 14. General — published 26 November
 
 ```
 🇨🇭 Investoren, Verbände und Kantone wollen Pensionskassen zu...
@@ -232,39 +264,6 @@ Why it matters:
 https://www.startupticker.ch/en/news/investoren-verbaende-und-kantone-wollen-pensionskassen-zu-vc-investments-motivieren
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Wachstum4iStockGetty.jpg
-
-## 13. Grant — published 26 November
-
-```
-🇨🇭 Cleantech macht das Rennen beim Swiss Technology Award
-
-🇨🇭 Cleantech macht das Rennen beim Swiss Technology Award Startupticker.ch
-
-Why it matters:
-📈 Energy and climate hardware is moving from subsidy toward genuine demand.
-🇨🇭 Switzerland combines deep materials science with disciplined engineering.
-🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
-
-https://www.technologyfund.ch/fileadmin/user_upload/presse/2019/2019.04.10_Swiss_Shrimp_im_Final_des_Swiss_Economic_Award.pdf
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/SwissTechnologyAward26.jpg
-🔗 **Links to the original source.**
-
-## 14. Round — published 26 November
-
-```
-🇨🇭 Swiss startup Synature secures €5.48 million to turn animal sounds...
-
-EU-Startups covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at €5.48 m.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at €5.48 m.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/
-```
-🖼️ **Article image:** none found, grab one from the article page.
 
 ## 15. Expansion — published 26 November
 
