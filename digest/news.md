@@ -1,12 +1,12 @@
 # Swiss DeepTech news digest
-_Generated 05 December 2026, covering the last 14 days. 30 stories._
+_Generated 06 December 2026, covering the last 14 days. 31 stories._
 
 1. **[GR3N closes a €15.5M Series B round](https://www.startupticker.ch/en/news/gr3n-closes-a-15-5m-series-b-round)**  
    startupticker.ch · sent in
 2. **[Swiss Robotics Startup coprod Raises $6M in Pre-Seed Funding to Simplify Custom Robot Hardware Development - AI Insider](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSExoZlJpSmw3ajlnUUhEYTlWaU1aUU0zdFlNNjJrVHlBRlZPTVNRd0NmYjBVZmNWaFprQ0RTYzcyM05yeWxoYXJRZ205N0xRbWh2LXR3WGtscUN1X2tKN2JSRDlKN0xKNV9aTjNubldfTERPWTZxYmh6SlpBbzNxemVFbVFIZXdpNDRPeVFzNnNrSGJ3Ry0zUmV1dEVrV1lEa2w0bnhYOGhDVXg2RWVJclJ4aUp2MWVWZkNXY0wyOUJTSjZnSzdJRkkwbXlpSjFzS0hMSTFLd0Z6UkU?oc=5)**  
    AI Insider · 23 Nov 2026 · relevance 30
-3. **[Nextesy, Swiss AI Startup with Balkan Roots, Raises €9M Seed Led by Swisscom Ventures - The Recursive](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjFmSDBka0x5Zm1KYzJWd0hCb3BRVHhJR01CZk83b1I4TWNOVlBQS3VjWWVKdkJpTDEwWTJQd0pEcU0wZm9ZdWVPenpLcE1IVlZoSXFDTnhyVU1nNWdaalVOazFhQ1VnNjhZbEZkWi0wbjIydzdwZm5tMUlDLVJmZDF0ME03ZTltb3Rpdlc0X25fM0NCRHM1cFFBVmRXQXFCWmxQVHlZUngwdkhobWlBZHhBVXpEQQ?oc=5)**  
-   The Recursive · 27 Nov 2026 · relevance 25
+3. **[Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for SMEs - Tech Funding News](https://news.google.com/rss/articles/CBMivwFBVV95cUxORmtBTVFtVWhUak5aZ3U5Z1piaHlGMXJGODd1V0ptOFlTejRlWER5Sm9lV0pjRkxWTmo3cE1FY2h6V0lodVk1b1JtM25aTHY2Y0lIVGxKbXV2TUpueWQzQlZ5RWtoY2FYSUlQbGROUUJMdmtheFN2c1phS0hScUt1bnJ0QzRsRFpNbGEzdGhqUVVqM0YzbnlXS1JqQ1ZaZHJiUFI3WjZYSEViSzJJRDRXcFBlNUZNU2pxVDI3TFo1bw?oc=5)**  
+   Tech Funding News · 27 Nov 2026 · relevance 21
 4. **[Surelio raises CHF 1M to secure AI agents](https://www.startupticker.ch/en/news/surelio-raises-chf-1m-to-secure-ai-agents)**  
    Startupticker · 23 Nov 2026 · relevance 20
 5. **[Synature raises CHF 5M to build the listening layer for animals](https://www.startupticker.ch/en/news/synature-raises-chf-5m-led-by-anais-ventures-to-build-the-listening-layer-for-animals)**  
@@ -47,17 +47,19 @@ _Generated 05 December 2026, covering the last 14 days. 30 stories._
    Startupticker · 26 Nov 2026 · relevance 10
 23. **[How proteins from viruses control genes](https://actu.epfl.ch/news/how-proteins-from-viruses-control-genes)**  
    EPFL News · 23 Nov 2026 · relevance 10
-24. **[Quantencomputer: Schweizer Banken sind ungenügend vorbereitet - Nau](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMXpqMVpLdFdkLVdFMl8xbFI4RlhsVGxvazhiZTF0Ym1jaWhCUThZMl9TLXQ0SmVPcHk5b3oybEZxZjhYUkZjTDB4S1NlQmJKOEZUdi10ZVBLRkhqUzgxMW9ocmlvaHM1SGs3OEIyXzFLRWJHNFFUOElLcFRod0htcUM1UWJXUEw0UTJWRWpVUGVwWDBxVEFKWThVNmJ2Mm1wN0c3Y3JURQ?oc=5)**  
-   Nau · 22 Nov 2026 · relevance 10
-25. **[Inventsys will mit neuem Mehrheitsaktionär weiterwachsen](https://www.startupticker.ch/en/news/inventsys-will-mit-neuem-mehrheitsaktionaer-weiterwachsen)**  
+24. **[Swiss AI data-security startup NativeAI lands $23,500 FIT grant - Dealroom](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQW1ib1JzbE9TM0tEOEtDMnMtTVl2anhtWjlJbGo3TTNESjN6a29GeFgtaFhCRHZVRkVJaG45blY5N0Vhc094Q0RMaG9KTGtEYzhWUUZWU1VkMHg4d0RxcUVhTEJmT1lDd28xZk5vVDJmOUF4Q2dLU0dUTzhDeWxsemVrVHF2RkNQbV8xYUw1bjktSkFBS2JLZm4xNkw?oc=5)**  
+   Dealroom · 04 Dec 2026 · relevance 8
+25. **[AI is making cyberattacks on banks worse, warns Swiss regulator - The Daily Star](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHlVWFpqa2llQzhrZWhEaDJOWnc4ZVp4M25VTy1ISFNaUWo4c2V0bHVWUmJBVEVLdXdEb0RubTB0WVdMeGlCTU50QzNZQmlqbmtlX2xvU1hib3YyT0Jrc1kzVVVOV2dSQzJ2elFEelNFYzNMN0l0aEVGeThpQ1hUZldIRVpRZVA4SkNwUjVuNGhSaDZFQzhLWTdPSXRvMWNVUXh1aGJveDVpNXFiZktFMFktc1o?oc=5)**  
+   The Daily Star · 02 Dec 2026 · relevance 8
+26. **[Inventsys will mit neuem Mehrheitsaktionär weiterwachsen](https://www.startupticker.ch/en/news/inventsys-will-mit-neuem-mehrheitsaktionaer-weiterwachsen)**  
    Startupticker · 30 Nov 2026 · relevance 8
-26. **[Fast eine Million von der Crowd für Longevity-Startup AYUN - Startupticker.ch](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUszTDBuYjZ2bHBNTjR5cmdISHlQTzl3Q212eENyZFhFLWNfX1oteXNYeWRZQXM4VHRtWk53RVd5VThZd0FaNjNlUGp4cWNTSTNac0ZhcUdGUFlFR2IzSzlZYmZtdUgtQkRoS1AtWU16Um00SFdoTHU0NDZ1ZFpCS2dFVmN5RFd0N3RfWjZVb3VUSXRnaWNqTmJYTm8?oc=5)**  
-   Startupticker.ch · 27 Nov 2026 · relevance 8
 27. **[Swiss researchers test phage hydrogel against resistant bacteria — News-Medical - UA.NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUkFQdGZjV0FLVHRsZ2dhdGFya1lSTnhsWnMzeTRFMm51Q3NwYWlCQ1RNR2sxQXFRWW5kN2VfamVuTUhSM2pFSGhPQ0hDWEtFQ2ZUblNZVmlndjNobjRXU1dtX0xOR2RtUk5GMTVVamJiOEY4NF9MWXpGM3VqOXk1MGRudkgybnI3N25tU25ZLVZCMnpzZ0pzenJyZ2t6c0kwenNGelJhdTl6VEN5Z1pDc09iZWRuUQ?oc=5)**  
    UA.NEWS · 26 Nov 2026 · relevance 8
 28. **[Unlocking the secrets of Basel's biotech boom: What drives the region's success - Labiotech.eu](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZUzVLTkhKWGtXVC0xMExOMmFGQ21zLTFMY0gwdl9Wajk4cC1SWkR2Q1NtbEhWWVlCeFE0NTB1OGFSQ05EUUdGVDBiNUthT0ZXeE9pVDJWZHVkTDJiMUJTTWhB?oc=5)**  
    Labiotech.eu · 24 Nov 2026 · relevance 8
 29. **[With human help, AI solves an old computing challenge](https://actu.epfl.ch/news/with-human-help-ai-solves-an-old-computing-challen)**  
    EPFL News · 03 Dec 2026 · relevance 7
-30. **[Bottneuro’s Miamind Neurostimulator receives first insurance coverage for depression](https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression)**  
+30. **[When moving in a crowd, peripheral vision takes over](https://actu.epfl.ch/news/when-moving-in-a-crowd-peripheral-vision-takes-o-2)**  
+   EPFL News · 27 Nov 2026 · relevance 6
+31. **[Bottneuro’s Miamind Neurostimulator receives first insurance coverage for depression](https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression)**  
    Startupticker · 03 Dec 2026 · relevance 5
