@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 06 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 07 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,23 +41,71 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Research — published 06 December
+## 1. Research — published 07 December
 
 ```
-🇨🇭 AI agent profiles people from public web for $100, ETH Zurich study...
+🇨🇭 AI designs new materials with fewer calculations
 
-AI agent profiles people from public web for $100, ETH Zurich study finds MLQ.ai The round is reported at $100,.
+EPFL News covers the story in Sion. Swiss cleantech keeps pairing serious science with real-world deployment.
 
 Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $100,.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+📈 Energy and climate hardware is moving from subsidy toward genuine demand.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
 
-https://mlq.ai/news/ai-agent-profiles-people-from-public-web-for-100-eth-zurich-study-finds/
+https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. Research — published 04 December
+## 2. Award — published 07 December
+
+```
+🇨🇭 Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt
+
+🇨🇭 Aus über 100 Innovationsprojekten von Startups und KMU hat das jurassische Startup Amarastesia das Rennen gemacht und gewinnt den mit 20'000 Franken dotierten Swiss Innovation Challenge Award. Der zweite Platz geht an das Biotech-Startup AzureCell und das Food-Startup UpGrain wird Dritter.
+
+Why it matters:
+📈 Early biological insight compounds into products years before anyone names a company.
+🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
+🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
+
+https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-amarastesia-gewinnt
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
+
+## 3. Grant — published 07 December
+
+```
+🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...
+
+ETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 4. General — published 07 December
+
+```
+🇨🇭 LOXO secures new investment from Capital Risque Fribourg
+
+Startupticker covers the story in Fribourg. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/LoxoPlanzer.jpg
+
+## 5. Research — published 04 December
 
 ```
 🇨🇭 Spider webs inspire smarter sensors
@@ -73,39 +121,23 @@ https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 3. Research — published 03 December
+## 6. Expansion — published 03 December
 
 ```
-🇨🇭 Researchers at ETH Zurich trained AI to make a robotic hand with...
+🇨🇭 Zürich’s Planted secures €20 million from EIB to expand production...
 
-Facebook covers the story in Zurich. Swiss robotics and applied AI keep moving from demo to deployment.
+EU-Startups covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at €20 m.
 
 Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+💰 Capital keeps following Swiss deep science, this time at €20 m.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.facebook.com/abscbnNEWS/videos/researchers-at-eth-zurich-trained-ai-to-make-a-robotic-hand-with-uneven-fingers-/2232030761059114/
+https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 4. Research — published 03 December
-
-```
-🇨🇭 With human help, AI solves an old computing challenge
-
-EPFL News covers the story in Sion. Swiss robotics and applied AI keep moving from demo to deployment.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://actu.epfl.ch/news/with-human-help-ai-solves-an-old-computing-challen
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 5. Research — published 02 December
+## 7. Research — published 02 December
 
 ```
 🇨🇭 Can AI unlock the secrets of how cells organize themselves?
@@ -121,7 +153,7 @@ https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 6. Partnership — published 02 December
+## 8. Partnership — published 02 December
 
 ```
 🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...
@@ -137,7 +169,7 @@ https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcu
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BerlinHeals_CMIC.png
 
-## 7. General — published 01 December
+## 9. General — published 01 December
 
 ```
 🇨🇭 UHCS secures a substantial investment
@@ -153,7 +185,7 @@ https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/UHCS%20symbolic%20picture.png
 
-## 8. General — published 01 December
+## 10. General — published 01 December
 
 ```
 🇨🇭 Neuchâtel Turns Watchmaking Precision into a Photonics Hub
@@ -169,7 +201,7 @@ https://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub
 ```
 🖼️ **Article image:** https://ggba.swiss/app/uploads/2026/12/Neuchatel_Photonics_vert_chateau_1180x811.jpg
 
-## 9. General — published 30 November
+## 11. General — published 30 November
 
 ```
 🇨🇭 Inventsys will mit neuem Mehrheitsaktionär weiterwachsen
@@ -185,44 +217,44 @@ https://www.startupticker.ch/en/news/inventsys-will-mit-neuem-mehrheitsaktionaer
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Inventsys.png
 
-## 10. Round — published 27 November
+## 12. Launch — published 30 November
 
 ```
-🇨🇭 Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to...
+🇨🇭 EPFL Unveils Open-Source MatInvent Materials Tool
 
-Tech Funding News covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $10.4M.
+Wisevoter covers the story. It is another data point in Switzerland's steady deep-tech build-out.
 
 Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $10.4M.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://techfundingnews.com/swiss-ai-startup-nextesy-raises-10-4m-from-swisscom-ventures-to-automate-bookkeeping-for-smes/
+https://wisevoter.com/world/2026/11/30/epfl-matinvent-open-source-materials-discovery
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 11. General — published 27 November
+## 13. General — published 30 November
 
 ```
-🇨🇭 Mobile energy startup emost secures two SECO contracts worth CHF 10...
+🇨🇭 ETH Zurich, Apple Build AI Navigation for Legged Robots
 
-🇨🇭 Zurich-based emost has been awarded two Swiss government contracts worth more than CHF 10 million to provide mobile battery systems to Ukraine. The round is reported at CHF 10 m.
+Wisevoter covers the story in Zurich. Swiss robotics and applied AI keep moving from demo to deployment.
 
 Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 10 m.
-🇨🇭 Switzerland combines deep materials science with disciplined engineering.
-🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
+📈 Automation is shifting from pilots to real commercial operations.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
-https://www.startupticker.ch/en/news/mobile-energy-startup-emost-secures-two-seco-contracts-worth-chf-10-million
+https://wisevoter.com/world/2026/11/30/eth-zurich-apple-ai-navigation-legged-robots
 ```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/emost_systems.png
+🖼️ **Article image:** none found, grab one from the article page.
 
-## 12. Grant — published 27 November
+## 14. Grant — published 27 November
 
 ```
 🇨🇭 Spark Award 2026: Sharper images for diagnostics
 
-Spark Award 2026: Sharper images for diagnostics ETH Zürich
+ETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
@@ -233,51 +265,19 @@ https://ethz.ch/en/news-and-events/eth-news/news/2026/11/spark-award-2026-sharpe
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 13. Research — published 27 November
+## 15. Round — published 27 November
 
 ```
-🇨🇭 When moving in a crowd, peripheral vision takes over
+🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians
 
-EPFL News covers the story in Sion. Swiss robotics and applied AI keep moving from demo to deployment.
+Dealroom covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $599.
 
 Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
+💰 Capital keeps following Swiss deep science, this time at $599.
 🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
 🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
-https://actu.epfl.ch/news/when-moving-in-a-crowd-peripheral-vision-takes-o-2
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 14. General — published 26 November
-
-```
-🇨🇭 Investoren, Verbände und Kantone wollen Pensionskassen zu...
-
-🇨🇭 Eine neue Initiative von Kantonen, Investoren, Deep Tech Nation Switzerland Foundation, economiesuisse und der Swiss Startup Association will Pensionskassen und Venture Capital näher zusammenbringen.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/investoren-verbaende-und-kantone-wollen-pensionskassen-zu-vc-investments-motivieren
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Wachstum4iStockGetty.jpg
-
-## 15. Expansion — published 26 November
-
-```
-🇨🇭 Anthropic Expands Zurich AI Research Hub at Fraumunsterpost Building...
-
-CASRAI covers the story in Zurich. Swiss robotics and applied AI keep moving from demo to deployment.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://casrai.org/news/anthropic-expands-zurich-ai-research-office-fraumunsterpost-eth-zurich-2026
+https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
