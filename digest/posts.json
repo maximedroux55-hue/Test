@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "mode": "Template drafts (set ANTHROPIC_API_KEY for AI-written posts).",
   "note": "Times are local. Schedule each post at its time on its date.",
   "cowork_prompt": "Open https://maxime-droux.com/digest/posts.json and schedule the posts listed at the end of this message, and only those. The file holds the shortlist; the list below says which of them I picked and when each one goes out. Match them by `index`. Ignore every other post in the file.\n\nFor each post, in order:\n- Type the `text` straight through, once, with real keystrokes. Never insert\n  text via JavaScript. It already ends with the article URL on its own line,\n  so do not add, move or retype the URL separately: typing it last is what makes\n  the link preview load the article photo.\n- Each post has exactly one @mention. Type `mention.type`, wait for the\n  dropdown, click the row matching `mention.expect`. If no row matches, post\n  it without the mention rather than tagging the wrong company. LinkedIn will\n  render the official name: that is expected and fine, do not fight it, do not\n  restart the post, do not rewrite it.\n- Schedule it at the date and time given for it in the list below. If no link\n  preview appears, schedule it anyway: do not hunt for an image.\n\nTwo attempts per post, then stop. If a post is not scheduled after two tries,\nleave it, move to the next one, and list it at the end. Never start a third.\n\nBefore you start, open the scheduled-posts list once and note what is already\nthere. Skip any post already scheduled: never schedule the same one twice.\n\nVerification:\n- Claims already settled against the article are not in the file. Check only\n  what `claims` still lists, and posts with needs_check: true (a figure nobody\n  has verified: confirm round closed / round name / amount received / investors\n  in THIS round). Both empty and false means schedule it, no research.\n\nAnything that fails: do not schedule it, and do not edit any file or commit\nanything. List the held posts at the end with the sentence you read and the\npage you read it on, and I will record them.\n\nReport what was scheduled and what was held.",
@@ -22,16 +22,16 @@
     },
     {
       "index": 3,
-      "text": "🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...\n\nETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html",
-      "link": "https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html",
+      "text": "🇨🇭 LOXO secures new investment from Capital Risque Fribourg\n\nStartupticker covers the story in Fribourg. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg",
+      "link": "https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg",
       "mention": {},
       "needs_check": false,
       "claims": []
     },
     {
       "index": 4,
-      "text": "🇨🇭 LOXO secures new investment from Capital Risque Fribourg\n\nStartupticker covers the story in Fribourg. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg",
-      "link": "https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg",
+      "text": "🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...\n\nETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html",
+      "link": "https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html",
       "mention": {},
       "needs_check": false,
       "claims": []
@@ -57,6 +57,14 @@
     },
     {
       "index": 7,
+      "text": "🇨🇭 Bottneuro’s Miamind Neurostimulator receives first insurance...\n\nStartupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression",
+      "link": "https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression",
+      "mention": {},
+      "needs_check": false,
+      "claims": []
+    },
+    {
+      "index": 8,
       "text": "🇨🇭 Can AI unlock the secrets of how cells organize themselves?\n\nEPFL News covers the story in Sion. Swiss cleantech keeps pairing serious science with real-world deployment. The round is reported at 2.85 million.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at 2.85 million.\n🇨🇭 Switzerland combines deep materials science with disciplined engineering.\n🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.\n\nhttps://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th",
       "link": "https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th",
       "mention": {},
@@ -64,7 +72,7 @@
       "claims": []
     },
     {
-      "index": 8,
+      "index": 9,
       "text": "🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...\n\nStartupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at $38M.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at $38M.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure",
       "link": "https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure",
       "mention": {},
@@ -74,17 +82,9 @@
       ]
     },
     {
-      "index": 9,
+      "index": 10,
       "text": "🇨🇭 UHCS secures a substantial investment\n\nA significant investment from the Montagu Foundation has partially funded the current UHCS Construction System funding round and is expected to help the Valais-based start-up continue its development.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment",
       "link": "https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
-    },
-    {
-      "index": 10,
-      "text": "🇨🇭 Neuchâtel Turns Watchmaking Precision into a Photonics Hub\n\nNeuchâtel Turns Watchmaking Precision into a Photonics Hub Greater Geneva Bern area (GGBa)\n\nWhy it matters:\n📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.\n🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.\n🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.\n\nhttps://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub/",
-      "link": "https://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub/",
       "mention": {},
       "needs_check": false,
       "claims": []
@@ -112,26 +112,6 @@
       "mention": {},
       "needs_check": false,
       "claims": []
-    },
-    {
-      "index": 14,
-      "text": "🇨🇭 Spark Award 2026: Sharper images for diagnostics\n\nETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://ethz.ch/en/news-and-events/eth-news/news/2026/11/spark-award-2026-sharper-images-for-diagnostics.html",
-      "link": "https://ethz.ch/en/news-and-events/eth-news/news/2026/11/spark-award-2026-sharper-images-for-diagnostics.html",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
-    },
-    {
-      "index": 15,
-      "text": "🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians\n\nDealroom covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $599.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at $599.\n🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.\n🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.\n\nhttps://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians",
-      "link": "https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians",
-      "mention": {},
-      "needs_check": true,
-      "claims": [
-        "the company is Footbao",
-        "the post states $599K: is that money received rather than a ceiling or a target, and has the round closed",
-        "the post states $599.: is that money received rather than a ceiling or a target, and has the round closed"
-      ]
     }
   ]
 }

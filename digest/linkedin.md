@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 07 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 08 December 2026. 13 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -73,23 +73,7 @@ https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
 
-## 3. Grant — published 07 December
-
-```
-🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...
-
-ETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 4. General — published 07 December
+## 3. General — published 07 December
 
 ```
 🇨🇭 LOXO secures new investment from Capital Risque Fribourg
@@ -104,6 +88,22 @@ Why it matters:
 https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/LoxoPlanzer.jpg
+
+## 4. Grant — published 07 December
+
+```
+🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...
+
+ETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html
+```
+🖼️ **Article image:** none found, grab one from the article page.
 
 ## 5. Research — published 04 December
 
@@ -137,7 +137,23 @@ https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. Research — published 02 December
+## 7. General — published 03 December
+
+```
+🇨🇭 Bottneuro’s Miamind Neurostimulator receives first insurance...
+
+Startupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Bottneuro_Miamind_neu.png
+
+## 8. Research — published 02 December
 
 ```
 🇨🇭 Can AI unlock the secrets of how cells organize themselves?
@@ -153,7 +169,7 @@ https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 8. Partnership — published 02 December
+## 9. Partnership — published 02 December
 
 ```
 🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...
@@ -169,7 +185,7 @@ https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcu
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BerlinHeals_CMIC.png
 
-## 9. General — published 01 December
+## 10. General — published 01 December
 
 ```
 🇨🇭 UHCS secures a substantial investment
@@ -184,22 +200,6 @@ Why it matters:
 https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/UHCS%20symbolic%20picture.png
-
-## 10. General — published 01 December
-
-```
-🇨🇭 Neuchâtel Turns Watchmaking Precision into a Photonics Hub
-
-Neuchâtel Turns Watchmaking Precision into a Photonics Hub Greater Geneva Bern area (GGBa)
-
-Why it matters:
-📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
-🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
-🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
-
-https://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub/
-```
-🖼️ **Article image:** https://ggba.swiss/app/uploads/2026/12/Neuchatel_Photonics_vert_chateau_1180x811.jpg
 
 ## 11. General — published 30 November
 
@@ -246,38 +246,6 @@ Why it matters:
 🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
 https://wisevoter.com/world/2026/11/30/eth-zurich-apple-ai-navigation-legged-robots
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 14. Grant — published 27 November
-
-```
-🇨🇭 Spark Award 2026: Sharper images for diagnostics
-
-ETH Zürich covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://ethz.ch/en/news-and-events/eth-news/news/2026/11/spark-award-2026-sharper-images-for-diagnostics.html
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 15. Round — published 27 November
-
-```
-🇨🇭 Swiss AI scouting startup Footbao raises $599K, signs Corinthians
-
-Dealroom covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $599.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $599.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://app.dealroom.co/news/note/swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
