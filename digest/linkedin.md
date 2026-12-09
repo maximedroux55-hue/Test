@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 08 December 2026. 13 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 09 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,23 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Research — published 07 December
+## 1. General — published 09 December
+
+```
+🇨🇭 Fusionality obtains funding to advance systems for fusion energy
+
+The EPFL spin-off Fusionality has received CHF 150,000 from Venture Kick to advance measurement, control, and data systems for nuclear fusion. The round is reported at CHF 150,000.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF 150,000.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
+
+https://www.startupticker.ch/en/news/fusionality-obtains-funding-to-advance-systems-for-fusion-energy
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FedericoFelici_JonasBuchli_Fusionality.png
+
+## 2. Research — published 07 December
 
 ```
 🇨🇭 AI designs new materials with fewer calculations
@@ -57,7 +73,7 @@ https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. Award — published 07 December
+## 3. Award — published 07 December
 
 ```
 🇨🇭 Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt
@@ -72,22 +88,6 @@ Why it matters:
 https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-amarastesia-gewinnt
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
-
-## 3. General — published 07 December
-
-```
-🇨🇭 LOXO secures new investment from Capital Risque Fribourg
-
-Startupticker covers the story in Fribourg. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/LoxoPlanzer.jpg
 
 ## 4. Grant — published 07 December
 
@@ -105,7 +105,39 @@ https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-o
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 5. Research — published 04 December
+## 5. General — published 07 December
+
+```
+🇨🇭 LOXO secures new investment from Capital Risque Fribourg
+
+Startupticker covers the story in Fribourg. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/LoxoPlanzer.jpg
+
+## 6. Research — published 06 December
+
+```
+🇨🇭 AI agent profiles people from public web for $100, ETH Zurich study...
+
+AI agent profiles people from public web for $100, ETH Zurich study finds MLQ.ai The round is reported at $100,.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $100,.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://mlq.ai/news/ai-agent-profiles-people-from-public-web-for-100-eth-zurich-study-finds/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 7. Research — published 04 December
 
 ```
 🇨🇭 Spider webs inspire smarter sensors
@@ -121,7 +153,23 @@ https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 6. Expansion — published 03 December
+## 8. General — published 03 December
+
+```
+🇨🇭 Bottneuro’s Miamind Neurostimulator receives first insurance...
+
+🇨🇭 As of November 1, 2026, Helsana, one of Switzerland's leading health insurers, covers up to 90% of the costs of the Miamind neurostimulator for treatment-resistant depression (TRD) under its PRIMEO supplemental health insurance product in Switzerland.
+
+Why it matters:
+📈 Early biological insight compounds into products years before anyone names a company.
+🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
+🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
+
+https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Bottneuro_Miamind_neu.png
+
+## 9. Expansion — published 03 December
 
 ```
 🇨🇭 Zürich’s Planted secures €20 million from EIB to expand production...
@@ -137,23 +185,7 @@ https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. General — published 03 December
-
-```
-🇨🇭 Bottneuro’s Miamind Neurostimulator receives first insurance...
-
-Startupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Bottneuro_Miamind_neu.png
-
-## 8. Research — published 02 December
+## 10. Research — published 02 December
 
 ```
 🇨🇭 Can AI unlock the secrets of how cells organize themselves?
@@ -169,23 +201,7 @@ https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 9. Partnership — published 02 December
-
-```
-🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...
-
-Startupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at $38M.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $38M.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BerlinHeals_CMIC.png
-
-## 10. General — published 01 December
+## 11. General — published 01 December
 
 ```
 🇨🇭 UHCS secures a substantial investment
@@ -201,7 +217,23 @@ https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/UHCS%20symbolic%20picture.png
 
-## 11. General — published 30 November
+## 12. General — published 01 December
+
+```
+🇨🇭 Neuchâtel Turns Watchmaking Precision into a Photonics Hub
+
+Neuchâtel Turns Watchmaking Precision into a Photonics Hub Greater Geneva Bern area (GGBa)
+
+Why it matters:
+📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
+🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
+🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+
+https://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub/
+```
+🖼️ **Article image:** https://ggba.swiss/app/uploads/2026/12/Neuchatel_Photonics_vert_chateau_1180x811.jpg
+
+## 13. General — published 30 November
 
 ```
 🇨🇭 Inventsys will mit neuem Mehrheitsaktionär weiterwachsen
@@ -217,7 +249,7 @@ https://www.startupticker.ch/en/news/inventsys-will-mit-neuem-mehrheitsaktionaer
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Inventsys.png
 
-## 12. Launch — published 30 November
+## 14. Launch — published 30 November
 
 ```
 🇨🇭 EPFL Unveils Open-Source MatInvent Materials Tool
@@ -233,7 +265,7 @@ https://wisevoter.com/world/2026/11/30/epfl-matinvent-open-source-materials-disc
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 13. General — published 30 November
+## 15. General — published 30 November
 
 ```
 🇨🇭 ETH Zurich, Apple Build AI Navigation for Legged Robots
