@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 10 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 11 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,55 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Research — published 10 December
+## 1. Research — published 11 December
+
+```
+🇨🇭 A perovskite solar cell built to last
+
+EPFL News covers the story in Sion. Swiss semiconductor work keeps turning academic research into industrial capability.
+
+Why it matters:
+📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
+🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
+🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
+
+https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 2. General — published 11 December
+
+```
+🇨🇭 AC Immune closes multi-million licensing agreement
+
+AC Immune SA, targeting the key pathologic misfolded proteins and pathways that drive neurodegenerative diseases, has entered into an exclusive global license agreement with Kiniksa Pharmaceuticals for the rights across all indications to AC Immune’s portfolio of NLRP3 inflammasome inhibitors. The round is reported at CHF48 m.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF48 m.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
+
+## 3. Launch — published 10 December
+
+```
+🇨🇭 Fully Funded ETH Zurich Summer Research Fellowship 2027 in...
+
+Global South Opportunities covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF 4,000.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF 4,000.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.globalsouthopportunities.com/2026/12/10/eth-zurich-2/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 4. Research — published 10 December
 
 ```
 🇨🇭 Prestigious European Consolidator Grants for four ETH Zurich researchers
@@ -57,7 +105,39 @@ https://ethz.ch/en/news-and-events/eth-news/news/2026/december/prestigious-europ
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. Research — published 10 December
+## 5. Acquisition — published 10 December
+
+```
+🇨🇭 Black Forest Labs acquires mimic robotics
+
+Black Forest Labs, Germany’s leading AI company, has acquired mimic robotics, the Zurich-based full-stack robot learning company. The team will continue to operate out of Zurich as Black Forest Labs Robotics.
+
+Why it matters:
+📈 Automation is shifting from pilots to real commercial operations.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://www.startupticker.ch/en/news/black-forest-labs-acquires-mimic-robotics
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/mimichands.jpg
+
+## 6. General — published 10 December
+
+```
+🇨🇭 Swiss innovators recognized across Europe
+
+🇨🇭 Cleantech, Medtech and Deeptech startups in Switzerland have been awarded in multiple competition across Europe, recognizing their innovation and entrepreneurial courage.
+
+Why it matters:
+📈 Automation is shifting from pilots to real commercial operations.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
+
+## 7. Research — published 10 December
 
 ```
 🇨🇭 Can cryptography help us trust artificial intelligence?
@@ -73,39 +153,23 @@ https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 3. Partnership — published 10 December
+## 8. General — published 07 December
 
 ```
-🇨🇭 Following its decision to focus on radiotherapy, Molecular Partners...
+🇨🇭 ETH Zurich Explores Manufacturing Construction Materials Using...
 
-Startupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.
+3Dnatives covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Vertragunterschreiben.jpg
-
-## 4. Research — published 07 December
-
-```
-🇨🇭 AI designs new materials with fewer calculations
-
-EPFL News covers the story in Sion. Swiss cleantech keeps pairing serious science with real-world deployment.
-
-Why it matters:
-📈 Energy and climate hardware is moving from subsidy toward genuine demand.
-🇨🇭 Switzerland combines deep materials science with disciplined engineering.
-🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
-
-https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
+https://www.3dnatives.com/en/etc-zurich-3d-printing-bacteria-08122026/amp/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 5. Award — published 07 December
+## 9. Award — published 07 December
 
 ```
 🇨🇭 Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt
@@ -121,23 +185,7 @@ https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
 
-## 6. General — published 07 December
-
-```
-🇨🇭 LOXO secures new investment from Capital Risque Fribourg
-
-Startupticker covers the story in Fribourg. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/LoxoPlanzer.jpg
-
-## 7. Grant — published 07 December
+## 10. Grant — published 07 December
 
 ```
 🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...
@@ -153,7 +201,7 @@ https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-o
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 8. Research — published 06 December
+## 11. Research — published 06 December
 
 ```
 🇨🇭 AI agent profiles people from public web for $100, ETH Zurich study...
@@ -169,7 +217,7 @@ https://mlq.ai/news/ai-agent-profiles-people-from-public-web-for-100-eth-zurich-
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 9. Research — published 04 December
+## 12. Research — published 04 December
 
 ```
 🇨🇭 Spider webs inspire smarter sensors
@@ -185,23 +233,7 @@ https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 10. Round — published 04 December
-
-```
-🇨🇭 Bouygues Construction wins CHF 310 million contract to build ETH...
-
-PropNewsTime covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF 310 m.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 310 m.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://propnewstime.com/latestnewsstories/NDIwMjc=/bouygues-construction-wins-chf-310-million-contract-to-build-eth-zurich-teaching-and-research-facility
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 11. Expansion — published 03 December
+## 13. Expansion — published 03 December
 
 ```
 🇨🇭 Zürich’s Planted secures €20 million from EIB to expand production...
@@ -217,7 +249,23 @@ https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 12. Research — published 02 December
+## 14. General — published 02 December
+
+```
+🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...
+
+Zug-based Berlin Heals Holding AG, a clinical-stage medtech company developing cardiac microcurrent therapy for patients with heart failure, has closed a $38 million (CHF 31.5 million) oversubscribed financing round. The round includes a strategic investment from Medtronic and existing investors. The round is reported at $38M.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $38M.
+🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
+🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
+
+https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BerlinHeals_CMIC.png
+
+## 15. Research — published 02 December
 
 ```
 🇨🇭 Can AI unlock the secrets of how cells organize themselves?
@@ -230,54 +278,6 @@ Why it matters:
 🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
 
 https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 13. General — published 01 December
-
-```
-🇨🇭 UHCS secures a substantial investment
-
-A significant investment from the Montagu Foundation has partially funded the current UHCS Construction System funding round and is expected to help the Valais-based start-up continue its development.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/UHCS%20symbolic%20picture.png
-
-## 14. General — published 01 December
-
-```
-🇨🇭 Neuchâtel Turns Watchmaking Precision into a Photonics Hub
-
-Neuchâtel Turns Watchmaking Precision into a Photonics Hub Greater Geneva Bern area (GGBa)
-
-Why it matters:
-📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
-🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
-🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
-
-https://ggba.swiss/en/neuchatel-turns-watchmaking-precision-into-a-photonics-hub/
-```
-🖼️ **Article image:** https://ggba.swiss/app/uploads/2026/12/Neuchatel_Photonics_vert_chateau_1180x811.jpg
-
-## 15. Launch — published 30 November
-
-```
-🇨🇭 EPFL Unveils Open-Source MatInvent Materials Tool
-
-Wisevoter covers the story. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://wisevoter.com/world/2026/11/30/epfl-matinvent-open-source-materials-discovery
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
