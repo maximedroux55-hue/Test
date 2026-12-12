@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 11 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 12 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -73,39 +73,24 @@ https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-ag
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
 
-## 3. Launch — published 10 December
+## 3. Award — published 11 December
 
 ```
-🇨🇭 Fully Funded ETH Zurich Summer Research Fellowship 2027 in...
+🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition
 
-Global South Opportunities covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF 4,000.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 4,000.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.globalsouthopportunities.com/2026/12/10/eth-zurich-2/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 4. Research — published 10 December
-
-```
-🇨🇭 Prestigious European Consolidator Grants for four ETH Zurich researchers
-
-ETH Zürich covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out.
+The ninth edition of Boldbrain Startup Challenge has concluded at the Palazzo dei Congressi in Lugano. The winners cover a wide range of areas, from deep-tech solutions for bio-monitoring and smart grid solutions to legal tech software for SMEs.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://ethz.ch/en/news-and-events/eth-news/news/2026/december/prestigious-european-consolidator-grants-for-four-eth-zurich-researchers.html
+https://www.boldbrain.ch/en/news/
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.boldbrain.ch/wp-content/uploads/2026/12/BB26_Neosens_AwardCeremony.jpg
+🔗 **Links to the original source.**
 
-## 5. Acquisition — published 10 December
+## 4. Acquisition — published 10 December
 
 ```
 🇨🇭 Black Forest Labs acquires mimic robotics
@@ -121,7 +106,7 @@ https://www.startupticker.ch/en/news/black-forest-labs-acquires-mimic-robotics
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/mimichands.jpg
 
-## 6. General — published 10 December
+## 5. General — published 10 December
 
 ```
 🇨🇭 Swiss innovators recognized across Europe
@@ -137,7 +122,7 @@ https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
 
-## 7. Research — published 10 December
+## 6. Research — published 10 December
 
 ```
 🇨🇭 Can cryptography help us trust artificial intelligence?
@@ -153,23 +138,71 @@ https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 8. General — published 07 December
+## 7. Grant — published 10 December
 
 ```
-🇨🇭 ETH Zurich Explores Manufacturing Construction Materials Using...
+🇨🇭 Two ERC Consolidator Grants awarded to University of Bern researchers
 
-3Dnatives covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out.
+Universität Bern covers the story in Bern. It is another data point in Switzerland's steady deep-tech build-out.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.3dnatives.com/en/etc-zurich-3d-printing-bacteria-08122026/amp/
+https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/two_erc_consolidator_grants_awarded_to_university_of_bern_researchers/index_eng.html
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 9. Award — published 07 December
+## 8. General — published 10 December
+
+```
+🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...
+
+Quantum Computing Report covers the story in Zurich. It is another sign that Swiss quantum and photonics research is edging toward commercial products.
+
+Why it matters:
+📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
+🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
+🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+
+https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 9. General — published 09 December
+
+```
+🇨🇭 Fusionality obtains funding to advance systems for fusion energy
+
+The EPFL spin-off Fusionality has received CHF 150,000 from Venture Kick to advance measurement, control, and data systems for nuclear fusion. The round is reported at CHF 150,000.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF 150,000.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
+
+https://www.startupticker.ch/en/news/fusionality-obtains-funding-to-advance-systems-for-fusion-energy
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FedericoFelici_JonasBuchli_Fusionality.png
+
+## 10. Research — published 07 December
+
+```
+🇨🇭 AI designs new materials with fewer calculations
+
+EPFL News covers the story in Sion. Swiss cleantech keeps pairing serious science with real-world deployment.
+
+Why it matters:
+📈 Energy and climate hardware is moving from subsidy toward genuine demand.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
+
+https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 11. Award — published 07 December
 
 ```
 🇨🇭 Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt
@@ -185,7 +218,7 @@ https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
 
-## 10. Grant — published 07 December
+## 12. Grant — published 07 December
 
 ```
 🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...
@@ -201,23 +234,7 @@ https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-o
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 11. Research — published 06 December
-
-```
-🇨🇭 AI agent profiles people from public web for $100, ETH Zurich study...
-
-AI agent profiles people from public web for $100, ETH Zurich study finds MLQ.ai The round is reported at $100,.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $100,.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://mlq.ai/news/ai-agent-profiles-people-from-public-web-for-100-eth-zurich-study-finds/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 12. Research — published 04 December
+## 13. Research — published 04 December
 
 ```
 🇨🇭 Spider webs inspire smarter sensors
@@ -233,7 +250,23 @@ https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 13. Expansion — published 03 December
+## 14. Grant — published 04 December
+
+```
+🇨🇭 Swiss AI data-security startup NativeAI lands $23,500 FIT grant
+
+Dealroom covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $23,500.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $23,500.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://app.dealroom.co/news/note/swiss-ai-data-security-startup-nativeai-lands-23-500-fit-grant
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 15. Expansion — published 03 December
 
 ```
 🇨🇭 Zürich’s Planted secures €20 million from EIB to expand production...
@@ -246,38 +279,6 @@ Why it matters:
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
 https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 14. General — published 02 December
-
-```
-🇨🇭 Berlin Heals secures $38M to advance microcurrent therapy for heart...
-
-Zug-based Berlin Heals Holding AG, a clinical-stage medtech company developing cardiac microcurrent therapy for patients with heart failure, has closed a $38 million (CHF 31.5 million) oversubscribed financing round. The round includes a strategic investment from Medtronic and existing investors. The round is reported at $38M.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $38M.
-🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
-🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
-
-https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BerlinHeals_CMIC.png
-
-## 15. Research — published 02 December
-
-```
-🇨🇭 Can AI unlock the secrets of how cells organize themselves?
-
-EPFL News covers the story in Sion. Swiss cleantech keeps pairing serious science with real-world deployment. The round is reported at 2.85 million.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at 2.85 million.
-🇨🇭 Switzerland combines deep materials science with disciplined engineering.
-🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
-
-https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
