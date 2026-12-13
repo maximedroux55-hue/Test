@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 12 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 13 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -90,7 +90,23 @@ https://www.boldbrain.ch/en/news/
 🖼️ **Article image:** https://www.boldbrain.ch/wp-content/uploads/2026/12/BB26_Neosens_AwardCeremony.jpg
 🔗 **Links to the original source.**
 
-## 4. Acquisition — published 10 December
+## 4. Research — published 10 December
+
+```
+🇨🇭 Prestigious European Consolidator Grants for four ETH Zurich researchers
+
+ETH Zürich covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://ethz.ch/en/news-and-events/eth-news/news/2026/december/prestigious-european-consolidator-grants-for-four-eth-zurich-researchers.html
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 5. Acquisition — published 10 December
 
 ```
 🇨🇭 Black Forest Labs acquires mimic robotics
@@ -106,7 +122,7 @@ https://www.startupticker.ch/en/news/black-forest-labs-acquires-mimic-robotics
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/mimichands.jpg
 
-## 5. General — published 10 December
+## 6. General — published 10 December
 
 ```
 🇨🇭 Swiss innovators recognized across Europe
@@ -122,7 +138,7 @@ https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
 
-## 6. Research — published 10 December
+## 7. Research — published 10 December
 
 ```
 🇨🇭 Can cryptography help us trust artificial intelligence?
@@ -138,55 +154,23 @@ https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. Grant — published 10 December
+## 8. Partnership — published 10 December
 
 ```
-🇨🇭 Two ERC Consolidator Grants awarded to University of Bern researchers
+🇨🇭 Following its decision to focus on radiotherapy, Molecular Partners...
 
-Universität Bern covers the story in Bern. It is another data point in Switzerland's steady deep-tech build-out.
+Startupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/two_erc_consolidator_grants_awarded_to_university_of_bern_researchers/index_eng.html
+https://www.startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Vertragunterschreiben.jpg
 
-## 8. General — published 10 December
-
-```
-🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...
-
-Quantum Computing Report covers the story in Zurich. It is another sign that Swiss quantum and photonics research is edging toward commercial products.
-
-Why it matters:
-📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
-🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
-🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
-
-https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 9. General — published 09 December
-
-```
-🇨🇭 Fusionality obtains funding to advance systems for fusion energy
-
-The EPFL spin-off Fusionality has received CHF 150,000 from Venture Kick to advance measurement, control, and data systems for nuclear fusion. The round is reported at CHF 150,000.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 150,000.
-🇨🇭 Switzerland combines deep materials science with disciplined engineering.
-🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
-
-https://www.startupticker.ch/en/news/fusionality-obtains-funding-to-advance-systems-for-fusion-energy
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FedericoFelici_JonasBuchli_Fusionality.png
-
-## 10. Research — published 07 December
+## 9. Research — published 07 December
 
 ```
 🇨🇭 AI designs new materials with fewer calculations
@@ -202,7 +186,7 @@ https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 11. Award — published 07 December
+## 10. Award — published 07 December
 
 ```
 🇨🇭 Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt
@@ -218,7 +202,7 @@ https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
 
-## 12. Grant — published 07 December
+## 11. Grant — published 07 December
 
 ```
 🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...
@@ -231,6 +215,22 @@ Why it matters:
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
 https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-of-time-award.html
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 12. Research — published 06 December
+
+```
+🇨🇭 AI agent profiles people from public web for $100, ETH Zurich study...
+
+AI agent profiles people from public web for $100, ETH Zurich study finds MLQ.ai The round is reported at $100,.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $100,.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://mlq.ai/news/ai-agent-profiles-people-from-public-web-for-100-eth-zurich-study-finds/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
