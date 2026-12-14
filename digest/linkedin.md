@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 13 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 14 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,39 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Research — published 11 December
+## 1. Round — published 14 December
+
+```
+🇨🇭 ELDICO Scientific finalises CHF 4.5 million Series A round
+
+Following recent instrument sales in Europe, the US and China, ELDICO Scientific has secured fresh funding to build on this momentum. The round is reported at CHF 4.5 m.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF 4.5 m.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Eldico_team.png
+
+## 2. Launch — published 14 December
+
+```
+🇨🇭 Verretex joins Women TechEU Flagship Program
+
+🇨🇭 Swiss cleantech Verretex has just been selected for the fifth cohort of Women TechEU, a highly competitive programme funded by the European Union that supports ‘deep tech’ start-ups led by women across Europe.
+
+Why it matters:
+📈 Energy and climate hardware is moving from subsidy toward genuine demand.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
+
+https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Verretex%20Team.jpeg
+
+## 3. Research — published 11 December
 
 ```
 🇨🇭 A perovskite solar cell built to last
@@ -57,23 +89,7 @@ https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. General — published 11 December
-
-```
-🇨🇭 AC Immune closes multi-million licensing agreement
-
-AC Immune SA, targeting the key pathologic misfolded proteins and pathways that drive neurodegenerative diseases, has entered into an exclusive global license agreement with Kiniksa Pharmaceuticals for the rights across all indications to AC Immune’s portfolio of NLRP3 inflammasome inhibitors. The round is reported at CHF48 m.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF48 m.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
-
-## 3. Award — published 11 December
+## 4. Award — published 11 December
 
 ```
 🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition
@@ -90,7 +106,23 @@ https://www.boldbrain.ch/en/news/
 🖼️ **Article image:** https://www.boldbrain.ch/wp-content/uploads/2026/12/BB26_Neosens_AwardCeremony.jpg
 🔗 **Links to the original source.**
 
-## 4. Research — published 10 December
+## 5. General — published 11 December
+
+```
+🇨🇭 AC Immune closes multi-million licensing agreement
+
+AC Immune SA, targeting the key pathologic misfolded proteins and pathways that drive neurodegenerative diseases, has entered into an exclusive global license agreement with Kiniksa Pharmaceuticals for the rights across all indications to AC Immune’s portfolio of NLRP3 inflammasome inhibitors. The round is reported at CHF48 m.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF48 m.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
+
+## 6. Research — published 10 December
 
 ```
 🇨🇭 Prestigious European Consolidator Grants for four ETH Zurich researchers
@@ -106,7 +138,7 @@ https://ethz.ch/en/news-and-events/eth-news/news/2026/december/prestigious-europ
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 5. Acquisition — published 10 December
+## 7. Acquisition — published 10 December
 
 ```
 🇨🇭 Black Forest Labs acquires mimic robotics
@@ -122,7 +154,7 @@ https://www.startupticker.ch/en/news/black-forest-labs-acquires-mimic-robotics
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/mimichands.jpg
 
-## 6. General — published 10 December
+## 8. General — published 10 December
 
 ```
 🇨🇭 Swiss innovators recognized across Europe
@@ -138,7 +170,7 @@ https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
 
-## 7. Research — published 10 December
+## 9. Research — published 10 December
 
 ```
 🇨🇭 Can cryptography help us trust artificial intelligence?
@@ -154,23 +186,23 @@ https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 8. Partnership — published 10 December
+## 10. Round — published 09 December
 
 ```
-🇨🇭 Following its decision to focus on radiotherapy, Molecular Partners...
+🇨🇭 Following successful funding, Swiss fintech Skew opens member...
 
-Startupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.
+Startupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off
+https://www.startupticker.ch/en/news/following-successful-funding-swiss-fintech-skew-opens-member-lending-to-businesses
 ```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Vertragunterschreiben.jpg
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Franken1000SJLievanoAdobe.png
 
-## 9. Research — published 07 December
+## 11. Research — published 07 December
 
 ```
 🇨🇭 AI designs new materials with fewer calculations
@@ -186,7 +218,7 @@ https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 10. Award — published 07 December
+## 12. Award — published 07 December
 
 ```
 🇨🇭 Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt
@@ -202,7 +234,7 @@ https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
 
-## 11. Grant — published 07 December
+## 13. Grant — published 07 December
 
 ```
 🇨🇭 Test-of-Time Award würdigt nachhaltigen Beitrag zur Fluidsimulation...
@@ -218,7 +250,7 @@ https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/12/test-o
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 12. Research — published 06 December
+## 14. Research — published 06 December
 
 ```
 🇨🇭 AI agent profiles people from public web for $100, ETH Zurich study...
@@ -234,23 +266,7 @@ https://mlq.ai/news/ai-agent-profiles-people-from-public-web-for-100-eth-zurich-
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 13. Research — published 04 December
-
-```
-🇨🇭 Spider webs inspire smarter sensors
-
-04.12.26 - An international research team led by EPFL has used the irregular shape of orb spider webs to design robotic sensors that detect touch with improved accuracy and resilience.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 14. Grant — published 04 December
+## 15. Grant — published 04 December
 
 ```
 🇨🇭 Swiss AI data-security startup NativeAI lands $23,500 FIT grant
@@ -263,22 +279,6 @@ Why it matters:
 🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
 https://app.dealroom.co/news/note/swiss-ai-data-security-startup-nativeai-lands-23-500-fit-grant
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 15. Expansion — published 03 December
-
-```
-🇨🇭 Zürich’s Planted secures €20 million from EIB to expand production...
-
-EU-Startups covers the story in Zürich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at €20 m.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at €20 m.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
