@@ -41,7 +41,23 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Launch — published 15 December
+## 1. Research — published 16 December
+
+```
+🇨🇭 Self Healing 4D Printing Materials Research at EPFL
+
+Self Healing 4D Printing Materials Research at EPFL 3DPrint.com
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 2. Launch — published 15 December
 
 ```
 🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...
@@ -58,7 +74,7 @@ https://www.mommdiagnostics.com/site-preeclampsia
 🖼️ **Article image:** https://static.wixstatic.com/media/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png
 🔗 **Links to the original source.**
 
-## 2. Research — published 15 December
+## 3. Research — published 15 December
 
 ```
 🇨🇭 Social scoring: Switzerland awards good and bad points
@@ -74,7 +90,23 @@ https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 3. Round — published 14 December
+## 4. Research — published 14 December
+
+```
+🇨🇭 ESA Quantum Study Tour comes to EPFL
+
+ESA Quantum Study Tour comes to EPFL EPFL
+
+Why it matters:
+📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
+🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
+🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+
+https://actu.epfl.ch/news/esa-quantum-study-tour-comes-to-epfl/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 5. Round — published 14 December
 
 ```
 🇨🇭 ELDICO Scientific finalises CHF 4.5 million Series A round
@@ -90,7 +122,7 @@ https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Eldico_team.png
 
-## 4. Launch — published 14 December
+## 6. Launch — published 14 December
 
 ```
 🇨🇭 Verretex joins Women TechEU Flagship Program
@@ -106,7 +138,7 @@ https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-progra
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Verretex%20Team.jpeg
 
-## 5. Research — published 11 December
+## 7. Research — published 11 December
 
 ```
 🇨🇭 A perovskite solar cell built to last
@@ -122,40 +154,39 @@ https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 6. Award — published 11 December
+## 8. Launch — published 10 December
 
 ```
-🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition
+🇨🇭 Fully Funded ETH Zurich Summer Research Fellowship 2027 in...
 
-The ninth edition of Boldbrain Startup Challenge has concluded at the Palazzo dei Congressi in Lugano. The winners cover a wide range of areas, from deep-tech solutions for bio-monitoring and smart grid solutions to legal tech software for SMEs.
+Global South Opportunities covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF 4,000.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF 4,000.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.globalsouthopportunities.com/2026/12/10/eth-zurich-2/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 9. Research — published 10 December
+
+```
+🇨🇭 Prestigious European Consolidator Grants for four ETH Zurich researchers
+
+ETH Zürich covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.boldbrain.ch/en/news/
+https://ethz.ch/en/news-and-events/eth-news/news/2026/december/prestigious-european-consolidator-grants-for-four-eth-zurich-researchers.html
 ```
-🖼️ **Article image:** https://www.boldbrain.ch/wp-content/uploads/2026/12/BB26_Neosens_AwardCeremony.jpg
-🔗 **Links to the original source.**
+🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. General — published 11 December
-
-```
-🇨🇭 AC Immune closes multi-million licensing agreement
-
-AC Immune SA, targeting the key pathologic misfolded proteins and pathways that drive neurodegenerative diseases, has entered into an exclusive global license agreement with Kiniksa Pharmaceuticals for the rights across all indications to AC Immune’s portfolio of NLRP3 inflammasome inhibitors. The round is reported at CHF48 m.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF48 m.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
-
-## 8. Research — published 10 December
+## 10. Research — published 10 December
 
 ```
 🇨🇭 Can cryptography help us trust artificial intelligence?
@@ -171,7 +202,7 @@ https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 9. General — published 10 December
+## 11. General — published 10 December
 
 ```
 🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...
@@ -187,23 +218,7 @@ https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 10. Acquisition — published 10 December
-
-```
-🇨🇭 Black Forest Labs acquires mimic robotics
-
-Startupticker.ch covers the story. Swiss robotics and applied AI keep moving from demo to deployment.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://www.startupticker.ch/en/news/black-forest-labs-acquires-mimic-robotics
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/mimichands.jpg
-
-## 11. General — published 10 December
+## 12. General — published 10 December
 
 ```
 🇨🇭 Swiss innovators recognized across Europe
@@ -219,7 +234,7 @@ https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
 
-## 12. General — published 09 December
+## 13. General — published 09 December
 
 ```
 🇨🇭 Fusionality obtains funding to advance systems for fusion energy
@@ -234,22 +249,6 @@ Why it matters:
 https://www.startupticker.ch/en/news/fusionality-obtains-funding-to-advance-systems-for-fusion-energy
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FedericoFelici_JonasBuchli_Fusionality.png
-
-## 13. Research — published 07 December
-
-```
-🇨🇭 AI designs new materials with fewer calculations
-
-EPFL News covers the story in Sion. Swiss cleantech keeps pairing serious science with real-world deployment.
-
-Why it matters:
-📈 Energy and climate hardware is moving from subsidy toward genuine demand.
-🇨🇭 Switzerland combines deep materials science with disciplined engineering.
-🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
-
-https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
-```
-🖼️ **Article image:** none found, grab one from the article page.
 
 ## 14. Award — published 07 December
 
