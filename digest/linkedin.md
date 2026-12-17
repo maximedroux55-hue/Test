@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 16 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 17 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,23 +41,7 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Research — published 16 December
-
-```
-🇨🇭 Self Healing 4D Printing Materials Research at EPFL
-
-Self Healing 4D Printing Materials Research at EPFL 3DPrint.com
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 2. Launch — published 15 December
+## 1. Launch — published 15 December
 
 ```
 🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...
@@ -74,7 +58,7 @@ https://www.mommdiagnostics.com/site-preeclampsia
 🖼️ **Article image:** https://static.wixstatic.com/media/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png
 🔗 **Links to the original source.**
 
-## 3. Research — published 15 December
+## 2. Research — published 15 December
 
 ```
 🇨🇭 Social scoring: Switzerland awards good and bad points
@@ -90,7 +74,7 @@ https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 4. Research — published 14 December
+## 3. Research — published 14 December
 
 ```
 🇨🇭 ESA Quantum Study Tour comes to EPFL
@@ -106,7 +90,7 @@ https://actu.epfl.ch/news/esa-quantum-study-tour-comes-to-epfl/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 5. Round — published 14 December
+## 4. Round — published 14 December
 
 ```
 🇨🇭 ELDICO Scientific finalises CHF 4.5 million Series A round
@@ -121,6 +105,22 @@ Why it matters:
 https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Eldico_team.png
+
+## 5. Research — published 14 December
+
+```
+🇨🇭 Laboratory of Catchment Hydrology and Geomorphology
+
+Laboratory of Catchment Hydrology and Geomorphology EPFL
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.epfl.ch/labs/change/
+```
+🖼️ **Article image:** none found, grab one from the article page.
 
 ## 6. Launch — published 14 December
 
@@ -154,21 +154,21 @@ https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 8. Launch — published 10 December
+## 8. General — published 11 December
 
 ```
-🇨🇭 Fully Funded ETH Zurich Summer Research Fellowship 2027 in...
+🇨🇭 AC Immune closes multi-million licensing agreement
 
-Global South Opportunities covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF 4,000.
+AC Immune SA, targeting the key pathologic misfolded proteins and pathways that drive neurodegenerative diseases, has entered into an exclusive global license agreement with Kiniksa Pharmaceuticals for the rights across all indications to AC Immune’s portfolio of NLRP3 inflammasome inhibitors. The round is reported at CHF48 m.
 
 Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 4,000.
+💰 Capital keeps following Swiss deep science, this time at CHF48 m.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.globalsouthopportunities.com/2026/12/10/eth-zurich-2/
+https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
 
 ## 9. Research — published 10 December
 
@@ -186,7 +186,23 @@ https://ethz.ch/en/news-and-events/eth-news/news/2026/december/prestigious-europ
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 10. Research — published 10 December
+## 10. General — published 10 December
+
+```
+🇨🇭 Swiss innovators recognized across Europe
+
+🇨🇭 Cleantech, Medtech and Deeptech startups in Switzerland have been awarded in multiple competition across Europe, recognizing their innovation and entrepreneurial courage.
+
+Why it matters:
+📈 Automation is shifting from pilots to real commercial operations.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
+
+## 11. Research — published 10 December
 
 ```
 🇨🇭 Can cryptography help us trust artificial intelligence?
@@ -202,7 +218,7 @@ https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 11. General — published 10 December
+## 12. General — published 10 December
 
 ```
 🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...
@@ -217,22 +233,6 @@ Why it matters:
 https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
-
-## 12. General — published 10 December
-
-```
-🇨🇭 Swiss innovators recognized across Europe
-
-🇨🇭 Cleantech, Medtech and Deeptech startups in Switzerland have been awarded in multiple competition across Europe, recognizing their innovation and entrepreneurial courage.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
 
 ## 13. General — published 09 December
 
@@ -250,21 +250,21 @@ https://www.startupticker.ch/en/news/fusionality-obtains-funding-to-advance-syst
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FedericoFelici_JonasBuchli_Fusionality.png
 
-## 14. Award — published 07 December
+## 14. Research — published 07 December
 
 ```
-🇨🇭 Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt
+🇨🇭 AI designs new materials with fewer calculations
 
-🇨🇭 Aus über 100 Innovationsprojekten von Startups und KMU hat das jurassische Startup Amarastesia das Rennen gemacht und gewinnt den mit 20'000 Franken dotierten Swiss Innovation Challenge Award. Der zweite Platz geht an das Biotech-Startup AzureCell und das Food-Startup UpGrain wird Dritter.
+EPFL News covers the story in Sion. Swiss cleantech keeps pairing serious science with real-world deployment.
 
 Why it matters:
-📈 Early biological insight compounds into products years before anyone names a company.
-🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
-🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
+📈 Energy and climate hardware is moving from subsidy toward genuine demand.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
 
-https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-amarastesia-gewinnt
+https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations
 ```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Swiss%20Innovation%20Challenge_Amarastesia.jpg
+🖼️ **Article image:** none found, grab one from the article page.
 
 ## 15. Grant — published 07 December
 
