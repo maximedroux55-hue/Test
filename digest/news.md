@@ -1,5 +1,5 @@
 # Swiss DeepTech news digest
-_Generated 18 December 2026, covering the last 14 days. 40 stories._
+_Generated 19 December 2026, covering the last 14 days. 41 stories._
 
 1. **[GR3N closes a €15.5M Series B round](https://www.startupticker.ch/en/news/gr3n-closes-a-15-5m-series-b-round)**  
    startupticker.ch · sent in
@@ -17,67 +17,69 @@ _Generated 18 December 2026, covering the last 14 days. 40 stories._
    Moneycab · 10 Dec 2026 · relevance 22
 8. **[Auterion raises $150 million Series C at a unicorn valuation](https://www.startupticker.ch/en/news/auterion-raises-150-million-series-c)**  
    Startupticker · 10 Dec 2026 · relevance 22
-9. **[Swiss-based Terra Quantum readies for $3.5bn US IPO in 2027 - Silicon Republic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVG4zT0ZrQmNUTkU0eFhrM0VfYzBBTy1SWGdrNzN4ZE9xRzY3dUV4MUZnNXFtS0dUS2IzQkxYMEZwdWRBYll4aV9kMzdGMlBudkE5ZkxsRjRNZ3hXUG12UlREMkV5UmxQZlFENmRWUkN2cVBkOEp1am82LVp5SjF5M0tKbEZESFR0RGhoa0hrZWdvNnZwTk4zUEY5VVYyaGlB?oc=5)**  
-   Silicon Republic · 16 Dec 2026 · relevance 20
-10. **[MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to the point of care](https://www.startupticker.ch/en/news/momm-diagnostics-secures-chf-900-000-to-bring-preeclampsia-testing-to-the-point-of-care)**  
+9. **[MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to the point of care](https://www.startupticker.ch/en/news/momm-diagnostics-secures-chf-900-000-to-bring-preeclampsia-testing-to-the-point-of-care)**  
    Startupticker · 15 Dec 2026 · relevance 19
-11. **[LatentWorlds raises $31M to build the data infrastructure stack for Physical AI](https://www.startupticker.ch/en/news/latentworlds-raises-31m-to-build-the-data-infrastructure-stack-for-physical-ai)**  
+10. **[LatentWorlds raises $31M to build the data infrastructure stack for Physical AI](https://www.startupticker.ch/en/news/latentworlds-raises-31m-to-build-the-data-infrastructure-stack-for-physical-ai)**  
    Startupticker · 11 Dec 2026 · relevance 17
-12. **[SamanTree Medical raises USD 43M to boost U.S. Expansion](https://www.startupticker.ch/en/news/samantree-medical-raises-usd-43m-to-boost-u-s-expansion)**  
+11. **[SamanTree Medical raises USD 43M to boost U.S. Expansion](https://www.startupticker.ch/en/news/samantree-medical-raises-usd-43m-to-boost-u-s-expansion)**  
    Startupticker · 09 Dec 2026 · relevance 16
+12. **[Following its decision to focus on radiotherapy, Molecular Partners launches a spin-off - Startupticker.ch](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWN4X0RKZk9mVG5kTWZHall1akgwYTlLSUtjcmhRZGNMckpzcFBndlQ0dk1tUWtZZTgzTXpVaXB0OXhSeHFiSXJzVjBjc1lxeEJuLVRtMWs2Z2U2QzJlZlBLazJaTlRDbnVEV3FQeERqVExveUFMRzJ3ekNMQjktaDVLcVJ5aVBNN1Z6MUNxb2lwNlhZTDhUX0lNU3dTRUQ4TGctYkJpUnNOTTNRd0dCbnBWMDk5anRnbWY2clZSb3o?oc=5)**  
+   Startupticker.ch · 10 Dec 2026 · relevance 15
 13. **[Fully Funded ETH Zurich Summer Research Fellowship 2027 in Switzerland | CHF 4,000 Stipend - Global South Opportunities](https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRmFmbFB6endUemg4RTRMQjlubUVBdWp1dVBQN3IybTZyLS1mTkZRMjRpbHdhbXYyQ095UnRyYWc3U0p0aWVUandYSWJpX0xYeXItTFkxX0xHcm02QVB1a1N2LW01djUtalFTLS1XRGUxRkE?oc=5)**  
-   Global South Opportunities · 18 Dec 2026 · relevance 15
-14. **[InnoMedica raises CHF 4.69 million ahead of Talineuren clinical trial](https://www.startupticker.ch/en/news/innomedica-raises-chf-4-69-million-ahead-of-talineuren-clinical-trial)**  
+   Global South Opportunities · 10 Dec 2026 · relevance 15
+14. **[Swiss Quantum Initiative Commits CHF 30 Million ($34.57 Million USD) Across Four National TRL-Enhancing Quantum Platforms - Quantum Computing Report](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ2ZuRl9SaGlYSjNmQzNLMENjTmJKbmdZTjhIdTVVMHBITGxkNmZMLWw4REp5Mk0zTnZOWVFtZ0taaUt2ZnhaYktWZHNSNHhrRF9tYkxqcDh3cExHTUpVTVEtdUdjckFNaVJJWEhWVXNwWVllSjNxZ3FVeDQ2MmhWU2RVdnJqTlkxbjJTYWxXYzBNVkllSE9RSFJWc3EtOV9aQnZpTUE4R09KZll2cWladGE0X2Z2MWR4OXpNWF9Pa1hLN0hxU0c0eVhhVUZPLVJ2ZUJMMVFaN0d2QkcycnM1QUMxMUo1WjdrcUHSAe8BQVVfeXFMTTg3RW0wNWdzQlpCaGJQNmhlRWdVeEN5aWVZcUczVXZZYWZBczJTN0hNZzRmTEt0amRVaXNDaVZvMVNFZU1fZ2JfYm13bndMNEJGS2JTTkE5MFVNMkJTRnBXMThWcnpXRFE4cWZtblptbUNfUktVbGZEajl5UDFQSDVvX0ZQZTVrR0xNSlBMZy0zMWtGejJMWlBLX2stUk5EUk5OeHlaTHJaRmMyend2bHRtaXBBdWtveHMtX1pIcnNtYWYyX2p3bGVFYmVEbmw1bzRYNEY1U0NWY09CZy16dVdvaVkxcFhTM0h5UmphUTA?oc=5)**  
+   Quantum Computing Report · 18 Dec 2026 · relevance 14
+15. **[InnoMedica raises CHF 4.69 million ahead of Talineuren clinical trial](https://www.startupticker.ch/en/news/innomedica-raises-chf-4-69-million-ahead-of-talineuren-clinical-trial)**  
    Startupticker · 08 Dec 2026 · relevance 14
-15. **[Enterprise AI startup Mentiora closes EUR 12 million round to unify customer insights](https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights)**  
+16. **[Enterprise AI startup Mentiora closes EUR 12 million round to unify customer insights](https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights)**  
    Startupticker · 18 Dec 2026 · relevance 13
-16. **[Following its decision to focus on radiotherapy, Molecular Partners launches a spin-off](https://www.startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off)**  
-   Startupticker · 10 Dec 2026 · relevance 13
 17. **[Prestigious European Consolidator Grants for four ETH Zurich researchers - ETH Zürich](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOME9td0ExTk1Wd0twRVFIdVc1N29sUFRsWC1OQmpYc0hvemR0UVkxU25RN2hUMlJIYll3WHFOVEhaMS1EZi13MTJpem1rUm5kZjlYTHA3YTJYUXhrekZsZkthY1lFYTVkZzREeW1VYW5XQ2F3NlJ3NlpmVUM4RHNReXl1b21KZjVJMXllbHAtSkVvSnpLbVlDMFNaSllONWluVTNtYVZtWnNIMDVleVI2V1lDMzN6UFFaQUY3Wjc1eEVPcmJOYTNJSFp3WVNxd0JNOEZBblptaw?oc=5)**  
    ETH Zürich · 10 Dec 2026 · relevance 13
 18. **[LOXO secures new investment from Capital Risque Fribourg](https://www.startupticker.ch/en/news/loxo-secures-new-investment-from-capital-risque-fribourg)**  
    Startupticker · 07 Dec 2026 · relevance 13
-19. **[Self Healing 4D Printing Materials Research at EPFL - 3DPrint.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHN2MnA1QzdtcHJnbzdGR0RRM1h5YndtNWRsbHc0VEt6UkpxQ0JDQm5idzRaYnRvVmJDcDlyTTI5VlEtQTlPcUVWbEUtOVA2cDIxM3RWQy1IYVdwMmVSYVFiVExVT1VkYnR4SHJNLUxVLVFyZmJUYkhUeUFXcFkyc29hZEFvd9IBiwFBVV95cUxOQjFUV1pxUk1KZVhnbUFrSFh1cDNBXy1SUWJYb1hKdENmWlRDcEt3ME91MG4yQ0owV1dacW14UnZHanJQLVNfMTdGTzJxU2kzVTRHNEtDaUctUldFc0Y0SmEwelVPSzBCNG5fYTB1Z2VpcEFhbUd3dDhpYUN3T3VGZktjTzU5ajdLbjRz?oc=5)**  
+19. **[EPFL researchers push perovskite solar cell stability to new heights - pv magazine Global](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFdZYktWVzBXMEJiV0NWZElWWFl5XzR2dmtJNm1Tc2ZDamF6cGc1YzRzdjBQcXNjY2p5WEZiaUZmQklLWVg2XzdvZWtLWmJVMGx5c1cwN0ExdE1KYzZtTk9ROGhZc09mamROTUlRWFZuMWVWZjVZd1Nra1RrNDVIMUwtRGFfc1JpLWFzSUZINWVxZjhqcTFHNVQ2Q3phT0VhVGtBdk9aUFZaMzFp?oc=5)**  
+   pv magazine Global · 17 Dec 2026 · relevance 12
+20. **[Self Healing 4D Printing Materials Research at EPFL - 3DPrint.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHN2MnA1QzdtcHJnbzdGR0RRM1h5YndtNWRsbHc0VEt6UkpxQ0JDQm5idzRaYnRvVmJDcDlyTTI5VlEtQTlPcUVWbEUtOVA2cDIxM3RWQy1IYVdwMmVSYVFiVExVT1VkYnR4SHJNLUxVLVFyZmJUYkhUeUFXcFkyc29hZEFvd9IBiwFBVV95cUxOQjFUV1pxUk1KZVhnbUFrSFh1cDNBXy1SUWJYb1hKdENmWlRDcEt3ME91MG4yQ0owV1dacW14UnZHanJQLVNfMTdGTzJxU2kzVTRHNEtDaUctUldFc0Y0SmEwelVPSzBCNG5fYTB1Z2VpcEFhbUd3dDhpYUN3T3VGZktjTzU5ajdLbjRz?oc=5)**  
    3DPrint.com · 16 Dec 2026 · relevance 12
-20. **[ESA Quantum Study Tour comes to EPFL - EPFL](https://news.google.com/rss/articles/CBMicEFVX3lxTFBEVW82bmxsbXFwcWh6bzF2TlJzYkwyMFpnRTBEb241aC1SOV90aC1iVElMVkkzUWJ5TkhSeHU0UlQ2eW5JZ0s3RVBqMktYNTlldXdfQzZtVkJOekdqVnVBRkpMUWM5aGMtd2w2ODU1OVI?oc=5)**  
-   EPFL · 14 Dec 2026 · relevance 12
-21. **[AI designs new materials with fewer calculations](https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations)**  
+21. **[Swiss-based Terra Quantum pushes $3.5 billion listing into 2027 - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNTFkb3RlcGN1Ylp5X0hTWWNMS184TTZVOHNHZHpGdExUb1JnVTZxT21BOEk3dWpFbXlRUUNoenlERTZYRVdLdjQtM3hSeUVudkExRU80encxNEZUMUZzV0tkMnBwcmVoR3U3ckVINUZaZk42S2E4N25PMHBOdDFHTmV5enJCTkxyRWZ6TF9oV3NoWXBuXzNwSzJ1OHdiZWlabHhaUktR?oc=5)**  
+   Reuters · 15 Dec 2026 · relevance 12
+22. **[AI designs new materials with fewer calculations](https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations)**  
    EPFL News · 07 Dec 2026 · relevance 11
-22. **[A new way to get more valuable materials from wood](https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood)**  
+23. **[Finland's Keva teams up with Swiss insurance giant to launch Finnish chip hub - AMWatch](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWOFBYZGYwdTBKcmZ5RmNQYmQ2Tk1PVjRqeC1oRlg5ZVpUSmN2enBGOEhtQ0hTMF9iNXZMdmNTYWlZWjVDdmR4a2tvQWY4dWwzSUlfT21hZmNTYU9PcDNoNXl3RzQ?oc=5)**  
+   AMWatch · 18 Dec 2026 · relevance 10
+24. **[A new way to get more valuable materials from wood](https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood)**  
    EPFL News · 17 Dec 2026 · relevance 10
-23. **[ELDICO Scientific finalises CHF 4.5 million Series A round](https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round)**  
+25. **[Advancing Quantum Network Technologies - Université de Genève - UNIGE](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWgxeWQ3SkhPZ2xGLXBuTWQ5UG81czlZN3djY2tfTFpVUGlZbDljVnpYZU54RVpUOEUzazlfUFFXZU8zOUF5YnRqQ1ZFUHoxRW5WZnhHSFhmOE1jOFdzTHIzcXR0R2s2bTN2WGFpQ1pTMUhHalBrdEdKTEVhNU1ZajhUMXQ?oc=5)**  
+   Université de Genève - UNIGE · 15 Dec 2026 · relevance 10
+26. **[ELDICO Scientific finalises CHF 4.5 million Series A round](https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round)**  
    Startupticker · 14 Dec 2026 · relevance 10
-24. **[A perovskite solar cell built to last](https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3)**  
-   EPFL News · 11 Dec 2026 · relevance 10
-25. **[Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt - Startupticker.ch](https://news.google.com/rss/articles/CBMioAFBVV95cUxNODZ6ZS1hdmlhcmhNMHc5QWJxLUJncnRBandJazlkMHZONUp2OUVQcmFteHpRNG5XblE4b0lJcmwwMUt5SWQyUVo1T3Q2VExXWjdGUHRPSFlBUVJ2cGJhTjI5MzJpYnBIR0twLXdGSmNFSE1hR1EyMXVROGVyWG40cjJnUXlXRUhaNkZiQU1QQmVRb2JFRDc5UTAtMTFwcDRn?oc=5)**  
-   Startupticker.ch · 07 Dec 2026 · relevance 10
-26. **[Spider webs inspire smarter sensors](https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2)**  
-   EPFL News · 04 Dec 2026 · relevance 10
-27. **[Swiss innovators recognized across Europe](https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe)**  
-   Startupticker · 10 Dec 2026 · relevance 9
-28. **[FIT supports three startup projects from UNIL, EPFL and HEIG-VD](https://www.startupticker.ch/en/news/fit-supports-three-projects-from-unil-epfl-and-heig-vd)**  
+27. **[Swiss Innovation Challenge: Medtech-Startup Amarastesia gewinnt](https://www.startupticker.ch/en/news/swiss-innovation-challenge-medtech-startup-amarastesia-gewinnt)**  
+   Startupticker · 07 Dec 2026 · relevance 10
+28. **[Swiss Researchers Turn Wood Into a Living Lamp With Fungal Foxfire Glow - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xTGxFZVJnU093VFlwN0l5a3pxRzVNeFNWaTVlbVNHQllvWFZnSUJNQm5QcWdWSk1rWEVhTU1POUpMOEJzaGRnTVkyOF8xdXM4T3NJQWQ0aHU2QkNXTm93ZGZUZ2JUN05aaXBDeFJIVzV6ZURSN1E?oc=5)**  
+   BigGo Finance · 18 Dec 2026 · relevance 8
+29. **[FIT supports three startup projects from UNIL, EPFL and HEIG-VD](https://www.startupticker.ch/en/news/fit-supports-three-projects-from-unil-epfl-and-heig-vd)**  
    Startupticker · 17 Dec 2026 · relevance 8
-29. **[Swiss entrepreneurship: strong framework conditions but limited growth ambitions](https://www.startupticker.ch/en/news/swiss-entrepreneurship-strong-framework-conditions-but-limited-growth-ambitions)**  
+30. **[Swiss entrepreneurship: strong framework conditions but limited growth ambitions](https://www.startupticker.ch/en/news/swiss-entrepreneurship-strong-framework-conditions-but-limited-growth-ambitions)**  
    Startupticker · 15 Dec 2026 · relevance 8
-30. **[Social scoring: Switzerland awards good and bad points](https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi)**  
+31. **[Social scoring: Switzerland awards good and bad points](https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi)**  
    EPFL News · 15 Dec 2026 · relevance 8
-31. **[Verretex joins Women TechEU Flagship Program](https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program)**  
+32. **[Verretex joins Women TechEU Flagship Program](https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program)**  
    Startupticker · 14 Dec 2026 · relevance 8
-32. **[Laboratory of Catchment Hydrology and Geomorphology - EPFL](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kQW1rUGFYeEEyb1V0dUswN3luUVJBM2lBZjJxRUNWWmw2Zzl0M2h4UHpYV1pzNlVmTU91eEcxdTBBSmtIeGp3?oc=5)**  
+33. **[Laboratory of Catchment Hydrology and Geomorphology - EPFL](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kQW1rUGFYeEEyb1V0dUswN3luUVJBM2lBZjJxRUNWWmw2Zzl0M2h4UHpYV1pzNlVmTU91eEcxdTBBSmtIeGp3?oc=5)**  
    EPFL · 14 Dec 2026 · relevance 8
-33. **[Using self-healing chemistry to reconfigure 3D-printed materials](https://actu.epfl.ch/news/using-self-healing-chemistry-to-reconfigure-3d-p-2)**  
+34. **[Using self-healing chemistry to reconfigure 3D-printed materials](https://actu.epfl.ch/news/using-self-healing-chemistry-to-reconfigure-3d-p-2)**  
    EPFL News · 14 Dec 2026 · relevance 8
-34. **[AC Immune closes multi-million licensing agreement](https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement)**  
+35. **[AC Immune closes multi-million licensing agreement](https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement)**  
    Startupticker · 11 Dec 2026 · relevance 8
-35. **[How a Swiss startup turned 50,000 neural networks into training data for a single AI model - the-decoder.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1VUTnAtMUhMMUJfbjM4RVFVbDBBVlFNT3ltQW5wcFFCb2I5Z3Q3WlJqLUJyODU4YUNqeVZmcFpLVkFpd2dSS2dGUktFbkU4dHRXZ3FIWHNGSjFJTnRDQll5NFR2cXo5eEViQl9HTVBUajR4ZWJTbkVGVWU3MHo0amhfQ0l6eDZQZDZsZHJ4QjhuU0dKaWtBUmRnTDB6eDNObVRhN0owZjFOZUJKVjloTzkxLUg?oc=5)**  
-   the-decoder.com · 10 Dec 2026 · relevance 8
-36. **[Can cryptography help us trust artificial intelligence?](https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig)**  
+36. **[How a Swiss startup turned 50,000 neural networks into training data for a single AI model - The Decoder](https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1VUTnAtMUhMMUJfbjM4RVFVbDBBVlFNT3ltQW5wcFFCb2I5Z3Q3WlJqLUJyODU4YUNqeVZmcFpLVkFpd2dSS2dGUktFbkU4dHRXZ3FIWHNGSjFJTnRDQll5NFR2cXo5eEViQl9HTVBUajR4ZWJTbkVGVWU3MHo0amhfQ0l6eDZQZDZsZHJ4QjhuU0dKaWtBUmRnTDB6eDNObVRhN0owZjFOZUJKVjloTzkxLUg?oc=5)**  
+   The Decoder · 10 Dec 2026 · relevance 8
+37. **[Can cryptography help us trust artificial intelligence?](https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig)**  
    EPFL News · 10 Dec 2026 · relevance 8
-37. **[Xsensio embarks on $38 million MIT Project](https://www.startupticker.ch/en/news/xsensio-embarks-on-38-million-mit-project)**  
+38. **[Xsensio embarks on $38 million MIT Project](https://www.startupticker.ch/en/news/xsensio-embarks-on-38-million-mit-project)**  
    Startupticker · 07 Dec 2026 · relevance 8
-38. **[Four promising startups get FIT backing](https://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing)**  
+39. **[Four promising startups get FIT backing](https://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing)**  
    Startupticker · 15 Dec 2026 · relevance 6
-39. **[KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz](https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globetrotter-zum-einsatz)**  
+40. **[KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz](https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globetrotter-zum-einsatz)**  
    Startupticker · 16 Dec 2026 · relevance 5
-40. **[Boldbrain 2026: Neosens wins first prize in the ninth edition](https://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition)**  
+41. **[Boldbrain 2026: Neosens wins first prize in the ninth edition](https://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition)**  
    Startupticker · 11 Dec 2026 · relevance 5
