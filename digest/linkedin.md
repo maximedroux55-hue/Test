@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 18 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 19 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,23 +41,7 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Launch — published 18 December
-
-```
-🇨🇭 Fully Funded ETH Zurich Summer Research Fellowship 2027 in...
-
-Global South Opportunities covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF 4,000.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 4,000.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.globalsouthopportunities.com/2026/12/10/eth-zurich-2/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 2. General — published 18 December
+## 1. General — published 18 December
 
 ```
 🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...
@@ -73,12 +57,28 @@ https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-1
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/laptoproboter.jpg
 
+## 2. Research — published 17 December
+
+```
+🇨🇭 A new way to get more valuable materials from wood
+
+EPFL News covers the story. Swiss semiconductor work keeps turning academic research into industrial capability.
+
+Why it matters:
+📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
+🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
+🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
+
+https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
 ## 3. Grant — published 17 December
 
 ```
 🇨🇭 EPFL spin-off Umi wins $115K FIT grant for satellite radio parts
 
-EPFL spin-off Umi wins $115K FIT grant for satellite radio parts Dealroom The round is reported at $115.
+Dealroom covers the story. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at $115.
 
 Why it matters:
 💰 Capital keeps following Swiss deep science, this time at $115.
@@ -89,21 +89,21 @@ https://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-sate
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 4. Research — published 16 December
+## 4. General — published 16 December
 
 ```
-🇨🇭 Self Healing 4D Printing Materials Research at EPFL
+🇨🇭 KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz
 
-Self Healing 4D Printing Materials Research at EPFL 3DPrint.com
+Das Zuger TravelTech-Startup playces.ai hat eine Plattform für Reisebüros und Reiseveranstalter entwickelt, mit der Offerten und Reiseunterlagen weitgehend automatisiert und im interaktiven Webseiten-Format generiert werden können.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl/
+https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globetrotter-zum-einsatz
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/playces_bildschirm-und-handy.png
 
 ## 5. Launch — published 15 December
 
@@ -138,21 +138,21 @@ https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. Research — published 14 December
+## 7. General — published 15 December
 
 ```
-🇨🇭 ESA Quantum Study Tour comes to EPFL
+🇨🇭 Four promising startups get FIT backing
 
-ESA Quantum Study Tour comes to EPFL EPFL
+The Foundation for Innovation and Technology (FIT) is supporting four new start-ups from the canton of Vaud. Evidone is receiving a CHF 100’000 Tech Seed loan to bring to market its system for automatically tracking surgical instruments in hospitals and sterilizations. The round is reported at CHF 100.
 
 Why it matters:
-📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
-🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
-🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+💰 Capital keeps following Swiss deep science, this time at CHF 100.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
-https://actu.epfl.ch/news/esa-quantum-study-tour-comes-to-epfl/
+https://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FIT%20December%202026.png
 
 ## 8. Round — published 14 December
 
@@ -170,23 +170,7 @@ https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Eldico_team.png
 
-## 9. Research — published 14 December
-
-```
-🇨🇭 Laboratory of Catchment Hydrology and Geomorphology
-
-Laboratory of Catchment Hydrology and Geomorphology EPFL
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.epfl.ch/labs/change/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 10. Launch — published 14 December
+## 9. Launch — published 14 December
 
 ```
 🇨🇭 Verretex joins Women TechEU Flagship Program
@@ -202,7 +186,7 @@ https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-progra
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Verretex%20Team.jpeg
 
-## 11. Research — published 11 December
+## 10. Research — published 11 December
 
 ```
 🇨🇭 A perovskite solar cell built to last
@@ -218,39 +202,40 @@ https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 12. General — published 10 December
+## 11. General — published 11 December
 
 ```
-🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...
+🇨🇭 AC Immune closes multi-million licensing agreement
 
-Quantum Computing Report covers the story in Zurich. It is another sign that Swiss quantum and photonics research is edging toward commercial products.
+AC Immune SA, targeting the key pathologic misfolded proteins and pathways that drive neurodegenerative diseases, has entered into an exclusive global license agreement with Kiniksa Pharmaceuticals for the rights across all indications to AC Immune’s portfolio of NLRP3 inflammasome inhibitors. The round is reported at CHF48 m.
 
 Why it matters:
-📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
-🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
-🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+💰 Capital keeps following Swiss deep science, this time at CHF48 m.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/
+https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
 
-## 13. Research — published 10 December
+## 12. Award — published 11 December
 
 ```
-🇨🇭 Prestigious European Consolidator Grants for four ETH Zurich researchers
+🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition
 
-ETH Zürich covers the story in Zurich. It is another data point in Switzerland's steady deep-tech build-out.
+The ninth edition of Boldbrain Startup Challenge has concluded at the Palazzo dei Congressi in Lugano. The winners cover a wide range of areas, from deep-tech solutions for bio-monitoring and smart grid solutions to legal tech software for SMEs.
 
 Why it matters:
 📈 Deep technology is where durable, defensible companies get built.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://ethz.ch/en/news-and-events/eth-news/news/2026/december/prestigious-european-consolidator-grants-for-four-eth-zurich-researchers.html
+https://www.boldbrain.ch/en/news/
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.boldbrain.ch/wp-content/uploads/2026/12/BB26_Neosens_AwardCeremony.jpg
+🔗 **Links to the original source.**
 
-## 14. General — published 10 December
+## 13. General — published 10 December
 
 ```
 🇨🇭 Swiss innovators recognized across Europe
@@ -266,7 +251,7 @@ https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
 
-## 15. Research — published 10 December
+## 14. Research — published 10 December
 
 ```
 🇨🇭 Can cryptography help us trust artificial intelligence?
@@ -279,6 +264,22 @@ Why it matters:
 🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
 
 https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 15. General — published 10 December
+
+```
+🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...
+
+Quantum Computing Report covers the story in Zurich. It is another sign that Swiss quantum and photonics research is edging toward commercial products.
+
+Why it matters:
+📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
+🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
+🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+
+https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ2JVbjIxRHBIV2N1UEZBb1ZIbndMRUpxR1hMYmlrZGxtVkpOOTRIS0psam1kc2ZQLW5ndnB2SVE4NlRpWHpEdUhmZjlWQ19rSUFzTjB5eWFZbDlEYjhyT2t1OGgtVElic2ZyUGlvWlloWl9rZW83VDY5R0FTYzNEQjFiOUZ6RmNObmlGM2gwMTg1RVJOSGlXVlZ2bzBCYVpMc2RBdTRMcm9BYW1Fano3alVSZ0FvRDhreTUzcHN2Z1g0dHFPRHBZcUhZQTFEbWhlQ1VkTTVmbjZOMmpWQWo5a9IB5gFBVV95cUxNaXZiZTZ0SExhdmxjaE5PcTg1Z1dIYVREOTl2cnRqMnVGTnpvckNXVHNwaV9WYjVWVFlVNnh4RUhYcTh2bmVCZl9vSzBxTllmeTRZcFA1RkJ1S280cFpKQVQxUmEzVzVDU0stYUVrdW5hRmlZSUNpNWFYRy16aXpYcXhFNjR6LWNDLTdKSmlDN1htUXJLeVFOQmNfeG12eDhhdmdpVXZzVGtudU9wOXVzQTVFWmxjOVE1Vlg3X1p3S1NlQTVvX2F5R09MXzZKcmRIRDR3LUFhMkZUZnVjeHR2aDUwWXlGQQ?oc=5
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
