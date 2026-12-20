@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 19 December 2026. 15 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 20 December 2026. 14 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -60,16 +60,16 @@ https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-1
 ## 2. Research — published 17 December
 
 ```
-🇨🇭 A new way to get more valuable materials from wood
+🇨🇭 EPFL researchers push perovskite solar cell stability to new heights
 
-EPFL News covers the story. Swiss semiconductor work keeps turning academic research into industrial capability.
+EPFL researchers push perovskite solar cell stability to new heights pv magazine Global
 
 Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood
+https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
@@ -186,23 +186,7 @@ https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-progra
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Verretex%20Team.jpeg
 
-## 10. Research — published 11 December
-
-```
-🇨🇭 A perovskite solar cell built to last
-
-EPFL News covers the story in Sion. Swiss semiconductor work keeps turning academic research into industrial capability.
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 11. General — published 11 December
+## 10. General — published 11 December
 
 ```
 🇨🇭 AC Immune closes multi-million licensing agreement
@@ -218,7 +202,7 @@ https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-ag
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Laborliquid.jpg
 
-## 12. Award — published 11 December
+## 11. Award — published 11 December
 
 ```
 🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition
@@ -235,7 +219,7 @@ https://www.boldbrain.ch/en/news/
 🖼️ **Article image:** https://www.boldbrain.ch/wp-content/uploads/2026/12/BB26_Neosens_AwardCeremony.jpg
 🔗 **Links to the original source.**
 
-## 13. General — published 10 December
+## 12. General — published 10 December
 
 ```
 🇨🇭 Swiss innovators recognized across Europe
@@ -251,23 +235,7 @@ https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/EnergyStartupDay_Winners.png
 
-## 14. Research — published 10 December
-
-```
-🇨🇭 Can cryptography help us trust artificial intelligence?
-
-EPFL News covers the story in Sion. Swiss robotics and applied AI keep moving from demo to deployment.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 15. General — published 10 December
+## 13. General — published 10 December
 
 ```
 🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...
@@ -279,7 +247,23 @@ Why it matters:
 🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
 🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
 
-https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ2JVbjIxRHBIV2N1UEZBb1ZIbndMRUpxR1hMYmlrZGxtVkpOOTRIS0psam1kc2ZQLW5ndnB2SVE4NlRpWHpEdUhmZjlWQ19rSUFzTjB5eWFZbDlEYjhyT2t1OGgtVElic2ZyUGlvWlloWl9rZW83VDY5R0FTYzNEQjFiOUZ6RmNObmlGM2gwMTg1RVJOSGlXVlZ2bzBCYVpMc2RBdTRMcm9BYW1Fano3alVSZ0FvRDhreTUzcHN2Z1g0dHFPRHBZcUhZQTFEbWhlQ1VkTTVmbjZOMmpWQWo5a9IB5gFBVV95cUxNaXZiZTZ0SExhdmxjaE5PcTg1Z1dIYVREOTl2cnRqMnVGTnpvckNXVHNwaV9WYjVWVFlVNnh4RUhYcTh2bmVCZl9vSzBxTllmeTRZcFA1RkJ1S280cFpKQVQxUmEzVzVDU0stYUVrdW5hRmlZSUNpNWFYRy16aXpYcXhFNjR6LWNDLTdKSmlDN1htUXJLeVFOQmNfeG12eDhhdmdpVXZzVGtudU9wOXVzQTVFWmxjOVE1Vlg3X1p3S1NlQTVvX2F5R09MXzZKcmRIRDR3LUFhMkZUZnVjeHR2aDUwWXlGQQ?oc=5
+https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
+
+## 14. Partnership — published 10 December
+
+```
+🇨🇭 Following its decision to focus on radiotherapy, Molecular Partners...
+
+Startupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/Vertragunterschreiben.jpg
 
