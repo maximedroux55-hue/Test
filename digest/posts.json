@@ -1,30 +1,46 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "mode": "Template drafts (set ANTHROPIC_API_KEY for AI-written posts).",
   "note": "Times are local. Schedule each post at its time on its date.",
   "cowork_prompt": "Open https://maxime-droux.com/digest/posts.json and schedule the posts listed at the end of this message, and only those. The file holds the shortlist; the list below says which of them I picked and when each one goes out. Match them by `index`. Ignore every other post in the file.\n\nFor each post, in order:\n- Type the `text` straight through, once, with real keystrokes. Never insert\n  text via JavaScript. It already ends with the article URL on its own line,\n  so do not add, move or retype the URL separately: typing it last is what makes\n  the link preview load the article photo.\n- Each post has exactly one @mention. Type `mention.type`, wait for the\n  dropdown, click the row matching `mention.expect`. If no row matches, post\n  it without the mention rather than tagging the wrong company. LinkedIn will\n  render the official name: that is expected and fine, do not fight it, do not\n  restart the post, do not rewrite it.\n- Schedule it at the date and time given for it in the list below. If no link\n  preview appears, schedule it anyway: do not hunt for an image.\n\nTwo attempts per post, then stop. If a post is not scheduled after two tries,\nleave it, move to the next one, and list it at the end. Never start a third.\n\nBefore you start, open the scheduled-posts list once and note what is already\nthere. Skip any post already scheduled: never schedule the same one twice.\n\nVerification:\n- Claims already settled against the article are not in the file. Check only\n  what `claims` still lists, and posts with needs_check: true (a figure nobody\n  has verified: confirm round closed / round name / amount received / investors\n  in THIS round). Both empty and false means schedule it, no research.\n\nAnything that fails: do not schedule it, and do not edit any file or commit\nanything. List the held posts at the end with the sentence you read and the\npage you read it on, and I will record them.\n\nReport what was scheduled and what was held.",
   "posts": [
     {
       "index": 1,
-      "text": "🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...\n\nZurich-based Mentiora builds the customer context engine for enterprise AI agents. The company has now closed a €12 million Seed round led by OneTarget. The funds will be used bring the technology to more enterprises worldwide and to take the customer context engine further beyond customer service. The round is reported at EUR 12 m.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at EUR 12 m.\n🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.\n🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.\n\nhttps://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights",
-      "link": "https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights",
+      "text": "🇨🇭 Swiss semiconductor company picks DFW for new headquarters\n\n🇨🇭 Swiss semiconductor company picks DFW for new headquarters The Business Journals\n\nWhy it matters:\n📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.\n🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.\n🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.\n\nhttps://www.bizjournals.com/dallas/news/2026/12/21/european-semiconductor-co-to-open-dfw-headquarters.html",
+      "link": "https://www.bizjournals.com/dallas/news/2026/12/21/european-semiconductor-co-to-open-dfw-headquarters.html",
       "mention": {},
-      "needs_check": true,
-      "claims": [
-        "the post states EUR 12 m: is that money received rather than a ceiling or a target, and has the round closed",
-        "the post states €12 m: is that money received rather than a ceiling or a target, and has the round closed"
-      ]
+      "needs_check": false,
+      "claims": []
     },
     {
       "index": 2,
-      "text": "🇨🇭 EPFL researchers push perovskite solar cell stability to new heights\n\nEPFL researchers push perovskite solar cell stability to new heights pv magazine Global\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/",
-      "link": "https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/",
+      "text": "🇨🇭 Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on...\n\nfinance.biggo.com covers the story. Swiss robotics and applied AI keep moving from demo to deployment.\n\nWhy it matters:\n📈 Automation is shifting from pilots to real commercial operations.\n🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.\n🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.\n\nhttps://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA",
+      "link": "https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA",
       "mention": {},
       "needs_check": false,
       "claims": []
     },
     {
       "index": 3,
+      "text": "🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...\n\nStartupticker covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at EUR 12 m.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at EUR 12 m.\n🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.\n🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.\n\nhttps://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights",
+      "link": "https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights",
+      "mention": {},
+      "needs_check": true,
+      "claims": [
+        "the company is Mentiora",
+        "the post states EUR 12 m: is that money received rather than a ceiling or a target, and has the round closed"
+      ]
+    },
+    {
+      "index": 4,
+      "text": "🇨🇭 EPFL researchers push perovskite solar cell stability to new heights\n\nEPFL researchers push perovskite solar cell stability to new heights pv magazine Global\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxOUFdZYktWVzBXMEJiV0NWZElWWFl5XzR2dmtJNm1Tc2ZDamF6cGc1YzRzdjBQcXNjY2p5WEZiaUZmQklLWVg2XzdvZWtLWmJVMGx5c1cwN0ExdE1KYzZtTk9ROGhZc09mamROTUlRWFZuMWVWZjVZd1Nra1RrNDVIMUwtRGFfc1JpLWFzSUZINWVxZjhqcTFHNVQ2Q3phT0VhVGtBdk9aUFZaMzFp?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFdZYktWVzBXMEJiV0NWZElWWFl5XzR2dmtJNm1Tc2ZDamF6cGc1YzRzdjBQcXNjY2p5WEZiaUZmQklLWVg2XzdvZWtLWmJVMGx5c1cwN0ExdE1KYzZtTk9ROGhZc09mamROTUlRWFZuMWVWZjVZd1Nra1RrNDVIMUwtRGFfc1JpLWFzSUZINWVxZjhqcTFHNVQ2Q3phT0VhVGtBdk9aUFZaMzFp?oc=5",
+      "mention": {},
+      "needs_check": false,
+      "claims": []
+    },
+    {
+      "index": 5,
       "text": "🇨🇭 EPFL spin-off Umi wins $115K FIT grant for satellite radio parts\n\nDealroom covers the story. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at $115.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at $115.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-satellite-radio-parts",
       "link": "https://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-satellite-radio-parts",
       "mention": {},
@@ -33,25 +49,6 @@
         "the company is Umi",
         "the post states $115K: is that money received rather than a ceiling or a target, and has the round closed",
         "the post states $115.: is that money received rather than a ceiling or a target, and has the round closed"
-      ]
-    },
-    {
-      "index": 4,
-      "text": "🇨🇭 KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz\n\nDas Zuger TravelTech-Startup playces.ai hat eine Plattform für Reisebüros und Reiseveranstalter entwickelt, mit der Offerten und Reiseunterlagen weitgehend automatisiert und im interaktiven Webseiten-Format generiert werden können.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globetrotter-zum-einsatz",
-      "link": "https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globetrotter-zum-einsatz",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
-    },
-    {
-      "index": 5,
-      "text": "🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...\n\nMOMM Diagnostics AG, a Basel-based medtech company developing a rapid point-of-care test for preeclampsia, has closed a pre-seed round of nearly CHF 900,000. MOMM's work is also supported by the Gates Foundation. The funding has enabled MOMM to take its test from the lab toward the clinic. The round is reported at CHF900,000.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at CHF900,000.\n🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.\n🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.\n\nhttps://www.mommdiagnostics.com/site-preeclampsia",
-      "link": "https://www.mommdiagnostics.com/site-preeclampsia",
-      "mention": {},
-      "needs_check": true,
-      "claims": [
-        "the post states CHF 900,000. M: is that money received rather than a ceiling or a target, and has the round closed",
-        "the post states CHF900,000.: is that money received rather than a ceiling or a target, and has the round closed"
       ]
     },
     {
@@ -64,75 +61,47 @@
     },
     {
       "index": 7,
-      "text": "🇨🇭 Four promising startups get FIT backing\n\nThe Foundation for Innovation and Technology (FIT) is supporting four new start-ups from the canton of Vaud. Evidone is receiving a CHF 100’000 Tech Seed loan to bring to market its system for automatically tracking surgical instruments in hospitals and sterilizations. The round is reported at CHF 100.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at CHF 100.\n🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.\n🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.\n\nhttps://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing",
-      "link": "https://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing",
+      "text": "🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...\n\n🇨🇭 The announcement lands. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF900,000.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at CHF900,000.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.mommdiagnostics.com/site-preeclampsia",
+      "link": "https://www.mommdiagnostics.com/site-preeclampsia",
       "mention": {},
       "needs_check": true,
       "claims": [
-        "the post states CHF 100.: is that money received rather than a ceiling or a target, and has the round closed"
+        "the company is MOMM Diagnostics",
+        "the post states CHF900,000: is that money received rather than a ceiling or a target, and has the round closed",
+        "the post states CHF900,000.: is that money received rather than a ceiling or a target, and has the round closed"
       ]
     },
     {
       "index": 8,
-      "text": "🇨🇭 ELDICO Scientific finalises CHF 4.5 million Series A round\n\nFollowing recent instrument sales in Europe, the US and China, ELDICO Scientific has secured fresh funding to build on this momentum. The round is reported at CHF 4.5 m.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at CHF 4.5 m.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round",
-      "link": "https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round",
+      "text": "🇨🇭 MindMetrix secures seed funding to advance into clinical trials\n\nStartupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/mindmetrix-secures-seed-funding-to-advance-into-clinical-trials",
+      "link": "https://www.startupticker.ch/en/news/mindmetrix-secures-seed-funding-to-advance-into-clinical-trials",
       "mention": {},
       "needs_check": true,
       "claims": [
-        "the post states CHF 4.5 m: is that money received rather than a ceiling or a target, and has the round closed"
+        "the company is MindMetrix",
+        "the post calls it a seed: is that the right name for this transaction"
       ]
     },
     {
       "index": 9,
-      "text": "🇨🇭 Verretex joins Women TechEU Flagship Program\n\n🇨🇭 Swiss cleantech Verretex has just been selected for the fifth cohort of Women TechEU, a highly competitive programme funded by the European Union that supports ‘deep tech’ start-ups led by women across Europe.\n\nWhy it matters:\n📈 Energy and climate hardware is moving from subsidy toward genuine demand.\n🇨🇭 Switzerland combines deep materials science with disciplined engineering.\n🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.\n\nhttps://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program",
-      "link": "https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
-    },
-    {
-      "index": 10,
-      "text": "🇨🇭 AC Immune closes multi-million licensing agreement\n\nAC Immune SA, targeting the key pathologic misfolded proteins and pathways that drive neurodegenerative diseases, has entered into an exclusive global license agreement with Kiniksa Pharmaceuticals for the rights across all indications to AC Immune’s portfolio of NLRP3 inflammasome inhibitors. The round is reported at CHF48 m.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at CHF48 m.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement",
-      "link": "https://www.startupticker.ch/en/news/ac-immune-closes-multi-million-licensing-agreement",
+      "text": "🇨🇭 LatentWorlds raises $31M to build the data infrastructure stack for...\n\nStartupticker covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $31M.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at $31M.\n🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.\n🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.\n\nhttps://www.startupticker.ch/en/news/latentworlds-raises-31m-to-build-the-data-infrastructure-stack-for-physical-ai",
+      "link": "https://www.startupticker.ch/en/news/latentworlds-raises-31m-to-build-the-data-infrastructure-stack-for-physical-ai",
       "mention": {},
       "needs_check": true,
       "claims": [
-        "the post states CHF48 m: is that money received rather than a ceiling or a target, and has the round closed"
+        "the company is LatentWorlds",
+        "the post states $31M: is that money received rather than a ceiling or a target, and has the round closed"
       ]
     },
     {
-      "index": 11,
-      "text": "🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition\n\nThe ninth edition of Boldbrain Startup Challenge has concluded at the Palazzo dei Congressi in Lugano. The winners cover a wide range of areas, from deep-tech solutions for bio-monitoring and smart grid solutions to legal tech software for SMEs.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.boldbrain.ch/en/news/",
-      "link": "https://www.boldbrain.ch/en/news/",
+      "index": 10,
+      "text": "🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition\n\nStartupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition",
+      "link": "https://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition",
       "mention": {},
       "needs_check": false,
       "claims": [
         "the company is Neosens"
       ]
-    },
-    {
-      "index": 12,
-      "text": "🇨🇭 Swiss innovators recognized across Europe\n\n🇨🇭 Cleantech, Medtech and Deeptech startups in Switzerland have been awarded in multiple competition across Europe, recognizing their innovation and entrepreneurial courage.\n\nWhy it matters:\n📈 Automation is shifting from pilots to real commercial operations.\n🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.\n🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.\n\nhttps://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe",
-      "link": "https://www.startupticker.ch/en/news/swiss-innovators-recognized-across-europe",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
-    },
-    {
-      "index": 13,
-      "text": "🇨🇭 ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for...\n\nQuantum Computing Report covers the story in Zurich. It is another sign that Swiss quantum and photonics research is edging toward commercial products.\n\nWhy it matters:\n📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.\n🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.\n🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.\n\nhttps://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/",
-      "link": "https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems/",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
-    },
-    {
-      "index": 14,
-      "text": "🇨🇭 Following its decision to focus on radiotherapy, Molecular Partners...\n\nStartupticker covers the story in Sion. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off",
-      "link": "https://www.startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
     }
   ]
 }
