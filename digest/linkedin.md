@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 21 December 2026. 10 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 22 December 2026. 14 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,23 +41,39 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. General — published 21 December
+## 1. Expansion — published 21 December
 
 ```
-🇨🇭 Swiss semiconductor company picks DFW for new headquarters
+🇨🇭 Swiss semiconductor company announced expansion to Dallas
 
-🇨🇭 Swiss semiconductor company picks DFW for new headquarters The Business Journals
+🇨🇭 Swiss semiconductor company announced expansion to Dallas Dallas News
 
 Why it matters:
 📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
 🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
 🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
 
-https://www.bizjournals.com/dallas/news/2026/12/21/european-semiconductor-co-to-open-dfw-headquarters.html
+https://www.dallasnews.com/business/energy/article/sealsq-swiss-semiconductor-dallas-expansion-22591907.php
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. Acquisition — published 20 December
+## 2. Policy — published 21 December
+
+```
+🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China
+
+🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China SWI swissinfo.ch
+
+Why it matters:
+📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
+🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
+🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
+
+https://www.swissinfo.ch/ger/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/92581193
+```
+🖼️ **Article image:** https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b9ea87ed642416c5186d3bdd7bc382940c0c45bb-92581180.jpg?ver=87b39def&fit=1200,900
+
+## 3. Acquisition — published 20 December
 
 ```
 🇨🇭 Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on...
@@ -73,12 +89,12 @@ https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 3. Round — published 18 December
+## 4. General — published 18 December
 
 ```
 🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...
 
-Startupticker covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at EUR 12 m.
+Zurich-based Mentiora builds the customer context engine for enterprise AI agents. The company has now closed a €12 million Seed round led by OneTarget. The funds will be used bring the technology to more enterprises worldwide and to take the customer context engine further beyond customer service. The round is reported at EUR 12 m.
 
 Why it matters:
 💰 Capital keeps following Swiss deep science, this time at EUR 12 m.
@@ -87,9 +103,9 @@ Why it matters:
 
 https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights
 ```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/laptoproboter.jpg
 
-## 4. Research — published 17 December
+## 5. Research — published 17 December
 
 ```
 🇨🇭 EPFL researchers push perovskite solar cell stability to new heights
@@ -101,11 +117,11 @@ Why it matters:
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFdZYktWVzBXMEJiV0NWZElWWFl5XzR2dmtJNm1Tc2ZDamF6cGc1YzRzdjBQcXNjY2p5WEZiaUZmQklLWVg2XzdvZWtLWmJVMGx5c1cwN0ExdE1KYzZtTk9ROGhZc09mamROTUlRWFZuMWVWZjVZd1Nra1RrNDVIMUwtRGFfc1JpLWFzSUZINWVxZjhqcTFHNVQ2Q3phT0VhVGtBdk9aUFZaMzFp?oc=5
+https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 5. Grant — published 17 December
+## 6. Grant — published 17 December
 
 ```
 🇨🇭 EPFL spin-off Umi wins $115K FIT grant for satellite radio parts
@@ -121,7 +137,40 @@ https://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-sate
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 6. Research — published 15 December
+## 7. General — published 16 December
+
+```
+🇨🇭 KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz
+
+Das Zuger TravelTech-Startup playces.ai hat eine Plattform für Reisebüros und Reiseveranstalter entwickelt, mit der Offerten und Reiseunterlagen weitgehend automatisiert und im interaktiven Webseiten-Format generiert werden können.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globetrotter-zum-einsatz
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/playces_bildschirm-und-handy.png
+
+## 8. Launch — published 15 December
+
+```
+🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...
+
+MOMM Diagnostics AG, a Basel-based medtech company developing a rapid point-of-care test for preeclampsia, has closed a pre-seed round of nearly CHF 900,000. MOMM's work is also supported by the Gates Foundation. The funding has enabled MOMM to take its test from the lab toward the clinic. The round is reported at CHF900,000.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF900,000.
+🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
+🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
+
+https://www.mommdiagnostics.com/site-preeclampsia
+```
+🖼️ **Article image:** https://static.wixstatic.com/media/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png
+🔗 **Links to the original source.**
+
+## 9. Research — published 15 December
 
 ```
 🇨🇭 Social scoring: Switzerland awards good and bad points
@@ -137,24 +186,71 @@ https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. Round — published 15 December
+## 10. General — published 15 December
 
 ```
-🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...
+🇨🇭 Four promising startups get FIT backing
 
-🇨🇭 The announcement lands. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF900,000.
+The Foundation for Innovation and Technology (FIT) is supporting four new start-ups from the canton of Vaud. Evidone is receiving a CHF 100’000 Tech Seed loan to bring to market its system for automatically tracking surgical instruments in hospitals and sterilizations. The round is reported at CHF 100.
 
 Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF900,000.
+💰 Capital keeps following Swiss deep science, this time at CHF 100.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FIT%20December%202026.png
+
+## 11. Research — published 14 December
+
+```
+🇨🇭 ESA Quantum Study Tour comes to EPFL
+
+ESA Quantum Study Tour comes to EPFL EPFL
+
+Why it matters:
+📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
+🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
+🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+
+https://actu.epfl.ch/news/esa-quantum-study-tour-comes-to-epfl/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 12. Round — published 14 December
+
+```
+🇨🇭 ELDICO Scientific finalises CHF 4.5 million Series A round
+
+Following recent instrument sales in Europe, the US and China, ELDICO Scientific has secured fresh funding to build on this momentum. The round is reported at CHF 4.5 m.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at CHF 4.5 m.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.mommdiagnostics.com/site-preeclampsia
+https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round
 ```
-🖼️ **Article image:** https://static.wixstatic.com/media/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png
-🔗 **Links to the original source.**
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Eldico_team.png
 
-## 8. Round — published 14 December
+## 13. Launch — published 14 December
+
+```
+🇨🇭 Verretex joins Women TechEU Flagship Program
+
+🇨🇭 Swiss cleantech Verretex has just been selected for the fifth cohort of Women TechEU, a highly competitive programme funded by the European Union that supports ‘deep tech’ start-ups led by women across Europe.
+
+Why it matters:
+📈 Energy and climate hardware is moving from subsidy toward genuine demand.
+🇨🇭 Switzerland combines deep materials science with disciplined engineering.
+🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
+
+https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Verretex%20Team.jpeg
+
+## 14. Round — published 14 December
 
 ```
 🇨🇭 MindMetrix secures seed funding to advance into clinical trials
@@ -168,37 +264,5 @@ Why it matters:
 
 https://www.startupticker.ch/en/news/mindmetrix-secures-seed-funding-to-advance-into-clinical-trials
 ```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 9. Round — published 11 December
-
-```
-🇨🇭 LatentWorlds raises $31M to build the data infrastructure stack for...
-
-Startupticker covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at $31M.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $31M.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://www.startupticker.ch/en/news/latentworlds-raises-31m-to-build-the-data-infrastructure-stack-for-physical-ai
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 10. Award — published 11 December
-
-```
-🇨🇭 Boldbrain 2026: Neosens wins first prize in the ninth edition
-
-Startupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition
-```
-🖼️ **Article image:** none found, grab one from the article page.
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Mindmetrix_Team.png
 
