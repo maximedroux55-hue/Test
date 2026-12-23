@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 22 December 2026. 14 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 23 December 2026. 13 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,19 +41,19 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Expansion — published 21 December
+## 1. General — published 22 December
 
 ```
-🇨🇭 Swiss semiconductor company announced expansion to Dallas
+🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters
 
-🇨🇭 Swiss semiconductor company announced expansion to Dallas Dallas News
+🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters D Magazine
 
 Why it matters:
 📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
 🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
 🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
 
-https://www.dallasnews.com/business/energy/article/sealsq-swiss-semiconductor-dallas-expansion-22591907.php
+https://www.dmagazine.com/business-economy/2026/12/swiss-semiconductor-company-picks-dallas-for-u-s-headquarters/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
@@ -105,28 +105,12 @@ https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-1
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/laptoproboter.jpg
 
-## 5. Research — published 17 December
-
-```
-🇨🇭 EPFL researchers push perovskite solar cell stability to new heights
-
-EPFL researchers push perovskite solar cell stability to new heights pv magazine Global
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 6. Grant — published 17 December
+## 5. Grant — published 17 December
 
 ```
 🇨🇭 EPFL spin-off Umi wins $115K FIT grant for satellite radio parts
 
-Dealroom covers the story. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at $115.
+EPFL spin-off Umi wins $115K FIT grant for satellite radio parts Dealroom The round is reported at $115.
 
 Why it matters:
 💰 Capital keeps following Swiss deep science, this time at $115.
@@ -137,7 +121,39 @@ https://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-sate
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. General — published 16 December
+## 6. Research — published 17 December
+
+```
+🇨🇭 A new way to get more valuable materials from wood
+
+EPFL News covers the story. Swiss semiconductor work keeps turning academic research into industrial capability.
+
+Why it matters:
+📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
+🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
+🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
+
+https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 7. General — published 17 December
+
+```
+🇨🇭 FONGIT Innovation Fund backs SkildMind, Kylys Aesthetics, Lightswing...
+
+SkildMind, Kylys Aesthetics, Lightswing Solar, and Talixeon are the latest companies to receive funding from the FONGIT Innovation Fund (FIF), the programme financed by the State of Geneva to support technology-driven startups, scale-ups and SMEs.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.startupticker.ch/en/news/fongit-innovation-fund-backs-skildmind-kylys-aesthetics-lightswing-solar-and-talixeon
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Skildmind%20founders.png
+
+## 8. General — published 16 December
 
 ```
 🇨🇭 KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz
@@ -153,7 +169,7 @@ https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/playces_bildschirm-und-handy.png
 
-## 8. Launch — published 15 December
+## 9. Launch — published 15 December
 
 ```
 🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...
@@ -170,7 +186,7 @@ https://www.mommdiagnostics.com/site-preeclampsia
 🖼️ **Article image:** https://static.wixstatic.com/media/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png
 🔗 **Links to the original source.**
 
-## 9. Research — published 15 December
+## 10. Research — published 15 December
 
 ```
 🇨🇭 Social scoring: Switzerland awards good and bad points
@@ -186,7 +202,7 @@ https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 10. General — published 15 December
+## 11. General — published 15 December
 
 ```
 🇨🇭 Four promising startups get FIT backing
@@ -201,22 +217,6 @@ Why it matters:
 https://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FIT%20December%202026.png
-
-## 11. Research — published 14 December
-
-```
-🇨🇭 ESA Quantum Study Tour comes to EPFL
-
-ESA Quantum Study Tour comes to EPFL EPFL
-
-Why it matters:
-📈 Photonics is one of the rare quantum fields with a credible near-term path to revenue.
-🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
-🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
-
-https://actu.epfl.ch/news/esa-quantum-study-tour-comes-to-epfl/
-```
-🖼️ **Article image:** none found, grab one from the article page.
 
 ## 12. Round — published 14 December
 
@@ -249,20 +249,4 @@ Why it matters:
 https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Verretex%20Team.jpeg
-
-## 14. Round — published 14 December
-
-```
-🇨🇭 MindMetrix secures seed funding to advance into clinical trials
-
-Startupticker covers the story. It is another data point in Switzerland's steady deep-tech build-out.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/mindmetrix-secures-seed-funding-to-advance-into-clinical-trials
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Mindmetrix_Team.png
 
