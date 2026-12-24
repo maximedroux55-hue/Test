@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 23 December 2026. 13 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 24 December 2026. 12 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -233,20 +233,4 @@ Why it matters:
 https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Eldico_team.png
-
-## 13. Launch — published 14 December
-
-```
-🇨🇭 Verretex joins Women TechEU Flagship Program
-
-🇨🇭 Swiss cleantech Verretex has just been selected for the fifth cohort of Women TechEU, a highly competitive programme funded by the European Union that supports ‘deep tech’ start-ups led by women across Europe.
-
-Why it matters:
-📈 Energy and climate hardware is moving from subsidy toward genuine demand.
-🇨🇭 Switzerland combines deep materials science with disciplined engineering.
-🧭 Capital-efficient climate hardware fits squarely in the Climb thesis.
-
-https://www.startupticker.ch/en/news/verretex-joins-women-techeu-flagship-program
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Verretex%20Team.jpeg
 
