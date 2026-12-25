@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 24 December 2026. 12 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 25 December 2026. 10 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -57,23 +57,7 @@ https://www.dmagazine.com/business-economy/2026/12/swiss-semiconductor-company-p
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. Policy — published 21 December
-
-```
-🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China
-
-🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China SWI swissinfo.ch
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://www.swissinfo.ch/ger/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/92581193
-```
-🖼️ **Article image:** https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b9ea87ed642416c5186d3bdd7bc382940c0c45bb-92581180.jpg?ver=87b39def&fit=1200,900
-
-## 3. Acquisition — published 20 December
+## 2. Acquisition — published 20 December
 
 ```
 🇨🇭 Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on...
@@ -89,7 +73,7 @@ https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 4. General — published 18 December
+## 3. General — published 18 December
 
 ```
 🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...
@@ -105,7 +89,7 @@ https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-1
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/laptoproboter.jpg
 
-## 5. Grant — published 17 December
+## 4. Grant — published 17 December
 
 ```
 🇨🇭 EPFL spin-off Umi wins $115K FIT grant for satellite radio parts
@@ -121,7 +105,7 @@ https://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-sate
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 6. Research — published 17 December
+## 5. Research — published 17 December
 
 ```
 🇨🇭 A new way to get more valuable materials from wood
@@ -137,7 +121,7 @@ https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 7. General — published 17 December
+## 6. General — published 17 December
 
 ```
 🇨🇭 FONGIT Innovation Fund backs SkildMind, Kylys Aesthetics, Lightswing...
@@ -153,7 +137,7 @@ https://www.startupticker.ch/en/news/fongit-innovation-fund-backs-skildmind-kyly
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Skildmind%20founders.png
 
-## 8. General — published 16 December
+## 7. General — published 16 December
 
 ```
 🇨🇭 KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz
@@ -169,40 +153,7 @@ https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globe
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/playces_bildschirm-und-handy.png
 
-## 9. Launch — published 15 December
-
-```
-🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...
-
-MOMM Diagnostics AG, a Basel-based medtech company developing a rapid point-of-care test for preeclampsia, has closed a pre-seed round of nearly CHF 900,000. MOMM's work is also supported by the Gates Foundation. The funding has enabled MOMM to take its test from the lab toward the clinic. The round is reported at CHF900,000.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF900,000.
-🇨🇭 Swiss academic biology remains one of Europe's most underrated sources of DeepTech company creation.
-🧭 Patient capital behind rigorous science is what turns Swiss labs into global businesses.
-
-https://www.mommdiagnostics.com/site-preeclampsia
-```
-🖼️ **Article image:** https://static.wixstatic.com/media/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png
-🔗 **Links to the original source.**
-
-## 10. Research — published 15 December
-
-```
-🇨🇭 Social scoring: Switzerland awards good and bad points
-
-🇨🇭 15.12.26 - EPFL researcher Johan Rochel has co-authored a study on social scoring – the process of observing and grading people’s behavior and associating consequences with that behavior. This practice, which has potentially serious consequences, is already widespread in Switzerland.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 11. General — published 15 December
+## 8. General — published 15 December
 
 ```
 🇨🇭 Four promising startups get FIT backing
@@ -218,19 +169,36 @@ https://www.startupticker.ch/en/news/four-promising-startups-get-fit-backing
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/FIT%20December%202026.png
 
-## 12. Round — published 14 December
+## 9. Round — published 15 December
 
 ```
-🇨🇭 ELDICO Scientific finalises CHF 4.5 million Series A round
+🇨🇭 MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to...
 
-Following recent instrument sales in Europe, the US and China, ELDICO Scientific has secured fresh funding to build on this momentum. The round is reported at CHF 4.5 m.
+🇨🇭 The announcement lands. It is another data point in Switzerland's steady deep-tech build-out. The round is reported at CHF900,000.
 
 Why it matters:
-💰 Capital keeps following Swiss deep science, this time at CHF 4.5 m.
+💰 Capital keeps following Swiss deep science, this time at CHF900,000.
 🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
 🧭 Backing that research early and capital-efficiently is what we do at Climb.
 
-https://www.startupticker.ch/en/news/eldico-scientific-finalises-chf-4-5-million-series-a-round
+https://www.mommdiagnostics.com/site-preeclampsia
 ```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Eldico_team.png
+🖼️ **Article image:** https://static.wixstatic.com/media/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a77ac0_2a7c871e93204de2bd97797b6e28ddea%7Emv2.png
+🔗 **Links to the original source.**
+
+## 10. Research — published 15 December
+
+```
+🇨🇭 Social scoring: Switzerland awards good and bad points
+
+EPFL News covers the story. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi
+```
+🖼️ **Article image:** none found, grab one from the article page.
 
