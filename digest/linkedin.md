@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 26 December 2026. 8 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 27 December 2026. 4 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,39 +41,7 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. General — published 22 December
-
-```
-🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters
-
-🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters D Magazine
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://www.dmagazine.com/business-economy/2026/12/swiss-semiconductor-company-picks-dallas-for-u-s-headquarters/
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 2. Policy — published 21 December
-
-```
-🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China
-
-🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China SWI swissinfo.ch
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://www.swissinfo.ch/ger/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/92581193
-```
-🖼️ **Article image:** https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b9ea87ed642416c5186d3bdd7bc382940c0c45bb-92581180.jpg?ver=87b39def&fit=1200,900
-
-## 3. Acquisition — published 20 December
+## 1. Acquisition — published 20 December
 
 ```
 🇨🇭 Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on...
@@ -89,7 +57,7 @@ https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 4. General — published 18 December
+## 2. General — published 18 December
 
 ```
 🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...
@@ -105,7 +73,7 @@ https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-1
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/laptoproboter.jpg
 
-## 5. Grant — published 17 December
+## 3. Grant — published 17 December
 
 ```
 🇨🇭 EPFL spin-off Umi wins $115K FIT grant for satellite radio parts
@@ -121,23 +89,7 @@ https://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-sate
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 6. Research — published 17 December
-
-```
-🇨🇭 A new way to get more valuable materials from wood
-
-EPFL News covers the story. Swiss semiconductor work keeps turning academic research into industrial capability.
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 7. General — published 17 December
+## 4. General — published 17 December
 
 ```
 🇨🇭 FONGIT Innovation Fund backs SkildMind, Kylys Aesthetics, Lightswing...
@@ -152,20 +104,4 @@ Why it matters:
 https://www.startupticker.ch/en/news/fongit-innovation-fund-backs-skildmind-kylys-aesthetics-lightswing-solar-and-talixeon
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Skildmind%20founders.png
-
-## 8. General — published 16 December
-
-```
-🇨🇭 KI-Plattform von playces.ai kommt bei Globetrotter zum Einsatz
-
-Das Zuger TravelTech-Startup playces.ai hat eine Plattform für Reisebüros und Reiseveranstalter entwickelt, mit der Offerten und Reiseunterlagen weitgehend automatisiert und im interaktiven Webseiten-Format generiert werden können.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/ki-plattform-von-playces-ai-kommt-bei-globetrotter-zum-einsatz
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/playces_bildschirm-und-handy.png
 
