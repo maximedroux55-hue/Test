@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 27 December 2026. 4 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 28 December 2026. 4 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,39 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Acquisition — published 20 December
+## 1. General — published 22 December
+
+```
+🇨🇭 Swiss semiconductor company picks DFW over AZ for new headquarters
+
+🇨🇭 Swiss semiconductor company picks DFW over AZ for new headquarters The Business Journals
+
+Why it matters:
+📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
+🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
+🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
+
+https://www.bizjournals.com/phoenix/news/2026/12/22/european-semiconductor-co-to-open-dfw-headquarters.html
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 2. Policy — published 21 December
+
+```
+🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China
+
+🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China SWI swissinfo.ch
+
+Why it matters:
+📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
+🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
+🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
+
+https://www.swissinfo.ch/ger/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/92581193
+```
+🖼️ **Article image:** https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b9ea87ed642416c5186d3bdd7bc382940c0c45bb-92581180.jpg?ver=87b39def&fit=1200,900
+
+## 3. Acquisition — published 20 December
 
 ```
 🇨🇭 Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on...
@@ -57,12 +89,12 @@ https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
-## 2. General — published 18 December
+## 4. Round — published 18 December
 
 ```
 🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...
 
-Zurich-based Mentiora builds the customer context engine for enterprise AI agents. The company has now closed a €12 million Seed round led by OneTarget. The funds will be used bring the technology to more enterprises worldwide and to take the customer context engine further beyond customer service. The round is reported at EUR 12 m.
+Startupticker covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at EUR 12 m.
 
 Why it matters:
 💰 Capital keeps following Swiss deep science, this time at EUR 12 m.
@@ -72,36 +104,4 @@ Why it matters:
 https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/laptoproboter.jpg
-
-## 3. Grant — published 17 December
-
-```
-🇨🇭 EPFL spin-off Umi wins $115K FIT grant for satellite radio parts
-
-EPFL spin-off Umi wins $115K FIT grant for satellite radio parts Dealroom The round is reported at $115.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at $115.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://app.dealroom.co/news/note/epfl-spin-off-umi-wins-115k-fit-grant-for-satellite-radio-parts
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 4. General — published 17 December
-
-```
-🇨🇭 FONGIT Innovation Fund backs SkildMind, Kylys Aesthetics, Lightswing...
-
-SkildMind, Kylys Aesthetics, Lightswing Solar, and Talixeon are the latest companies to receive funding from the FONGIT Innovation Fund (FIF), the programme financed by the State of Geneva to support technology-driven startups, scale-ups and SMEs.
-
-Why it matters:
-📈 Deep technology is where durable, defensible companies get built.
-🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
-🧭 Backing that research early and capital-efficiently is what we do at Climb.
-
-https://www.startupticker.ch/en/news/fongit-innovation-fund-backs-skildmind-kylys-aesthetics-lightswing-solar-and-talixeon
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/Skildmind%20founders.png
 
