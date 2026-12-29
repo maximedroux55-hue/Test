@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 28 December 2026. 4 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 29 December 2026. 3 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,23 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. General — published 22 December
+## 1. General — published 28 December
+
+```
+🇨🇭 DIC Invests in Swiss Startup Enact to Advance Force-Sensing Robotics
+
+🇨🇭 DIC Invests in Swiss Startup Enact to Advance Force-Sensing Robotics Chemical Industry Digest
+
+Why it matters:
+📈 Automation is shifting from pilots to real commercial operations.
+🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
+🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
+
+https://chemindigest.com/dic-invests-in-swiss-startup-enact-to-advance-force-sensing-robotics/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 2. General — published 22 December
 
 ```
 🇨🇭 Swiss semiconductor company picks DFW over AZ for new headquarters
@@ -56,22 +72,6 @@ Why it matters:
 https://www.bizjournals.com/phoenix/news/2026/12/22/european-semiconductor-co-to-open-dfw-headquarters.html
 ```
 🖼️ **Article image:** none found, grab one from the article page.
-
-## 2. Policy — published 21 December
-
-```
-🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China
-
-🇨🇭 US-Kongress beschliesst Gesetze zu Chiplieferungen nach China SWI swissinfo.ch
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://www.swissinfo.ch/ger/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/92581193
-```
-🖼️ **Article image:** https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b9ea87ed642416c5186d3bdd7bc382940c0c45bb-92581180.jpg?ver=87b39def&fit=1200,900
 
 ## 3. Acquisition — published 20 December
 
@@ -88,20 +88,4 @@ Why it matters:
 https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA
 ```
 🖼️ **Article image:** none found, grab one from the article page.
-
-## 4. Round — published 18 December
-
-```
-🇨🇭 Enterprise AI startup Mentiora closes EUR 12 million round to unify...
-
-Startupticker covers the story. Swiss robotics and applied AI keep moving from demo to deployment. The round is reported at EUR 12 m.
-
-Why it matters:
-💰 Capital keeps following Swiss deep science, this time at EUR 12 m.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://www.startupticker.ch/en/news/enterprise-ai-startup-mentiora-closes-eur-12-million-round-to-unify-customer-insights
-```
-🖼️ **Article image:** https://www.startupticker.ch/assets/images/symbolbilder/laptoproboter.jpg
 
