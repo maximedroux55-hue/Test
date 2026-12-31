@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 30 December 2026. 3 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 31 December 2026. 2 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,51 +41,35 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Expansion — published 21 December
+## 1. Round — published 30 December
 
 ```
-🇨🇭 Swiss semiconductor company announced expansion to Dallas
+🇨🇭 Bootstrap Europe has raised over $400 million in the past 12 months
 
-🇨🇭 Swiss semiconductor company announced expansion to Dallas Dallas News
+Bootstrap Europe’s Venture debt Fund IV has reached €183 million - already surpassing its predecessor. Combined with its €190 million Bootstrap 4F Women Backing Women Fund of Funds, the firm has raised over $400 million. The round is reported at $400 m.
+
+Why it matters:
+💰 Capital keeps following Swiss deep science, this time at $400 m.
+🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.
+🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.
+
+https://www.startupticker.ch/en/news/bootstrap-europe-has-raised-over-400-million-in-the-past-12-months
+```
+🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BootstrapEuropeTeam.jpg
+
+## 2. General — published 22 December
+
+```
+🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters
+
+🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters D Magazine
 
 Why it matters:
 📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
 🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
 🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
 
-https://www.dallasnews.com/business/energy/article/sealsq-swiss-semiconductor-dallas-expansion-22591907.php
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 2. General — published 21 December
-
-```
-🇨🇭 Swiss semiconductor company picks DFW for new headquarters
-
-🇨🇭 Swiss semiconductor company picks DFW for new headquarters The Business Journals
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://www.bizjournals.com/dallas/news/2026/12/21/european-semiconductor-co-to-open-dfw-headquarters.html
-```
-🖼️ **Article image:** none found, grab one from the article page.
-
-## 3. Acquisition — published 20 December
-
-```
-🇨🇭 Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on...
-
-finance.biggo.com covers the story. Swiss robotics and applied AI keep moving from demo to deployment.
-
-Why it matters:
-📈 Automation is shifting from pilots to real commercial operations.
-🇨🇭 Switzerland's robotics ecosystem, anchored by ETH and EPFL, is world class.
-🧭 Hard engineering with a clear path to revenue is the Swiss DeepTech we back at Climb.
-
-https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA
+https://www.dmagazine.com/business-economy/2026/12/swiss-semiconductor-company-picks-dallas-for-u-s-headquarters/
 ```
 🖼️ **Article image:** none found, grab one from the article page.
 
