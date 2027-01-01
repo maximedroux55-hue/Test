@@ -1,11 +1,19 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "mode": "Template drafts (set ANTHROPIC_API_KEY for AI-written posts).",
   "note": "Times are local. Schedule each post at its time on its date.",
   "cowork_prompt": "Open https://maxime-droux.com/digest/posts.json and schedule the posts listed at the end of this message, and only those. The file holds the shortlist; the list below says which of them I picked and when each one goes out. Match them by `index`. Ignore every other post in the file.\n\nFor each post, in order:\n- Type the `text` straight through, once, with real keystrokes. Never insert\n  text via JavaScript. It already ends with the article URL on its own line,\n  so do not add, move or retype the URL separately: typing it last is what makes\n  the link preview load the article photo.\n- Each post has exactly one @mention. Type `mention.type`, wait for the\n  dropdown, click the row matching `mention.expect`. If no row matches, post\n  it without the mention rather than tagging the wrong company. LinkedIn will\n  render the official name: that is expected and fine, do not fight it, do not\n  restart the post, do not rewrite it.\n- Schedule it at the date and time given for it in the list below. If no link\n  preview appears, schedule it anyway: do not hunt for an image.\n\nTwo attempts per post, then stop. If a post is not scheduled after two tries,\nleave it, move to the next one, and list it at the end. Never start a third.\n\nBefore you start, open the scheduled-posts list once and note what is already\nthere. Skip any post already scheduled: never schedule the same one twice.\n\nVerification:\n- Claims already settled against the article are not in the file. Check only\n  what `claims` still lists, and posts with needs_check: true (a figure nobody\n  has verified: confirm round closed / round name / amount received / investors\n  in THIS round). Both empty and false means schedule it, no research.\n\nAnything that fails: do not schedule it, and do not edit any file or commit\nanything. List the held posts at the end with the sentence you read and the\npage you read it on, and I will record them.\n\nReport what was scheduled and what was held.",
   "posts": [
     {
       "index": 1,
+      "text": "🇨🇭 Empa researchers in Switzerland made wood that glows green with a...\n\nECOticias.com covers the story. It is another data point in Switzerland's steady deep-tech build-out.\n\nWhy it matters:\n📈 Deep technology is where durable, defensible companies get built.\n🇨🇭 Switzerland turns world-class research into companies with unusual consistency.\n🧭 Backing that research early and capital-efficiently is what we do at Climb.\n\nhttps://www.ecoticias.com/en/empa-glowing-wood-fungus-foxfire-necklace-desarmillaria-tabescens/55003/",
+      "link": "https://www.ecoticias.com/en/empa-glowing-wood-fungus-foxfire-necklace-desarmillaria-tabescens/55003/",
+      "mention": {},
+      "needs_check": false,
+      "claims": []
+    },
+    {
+      "index": 2,
       "text": "🇨🇭 Bootstrap Europe has raised over $400 million in the past 12 months\n\nBootstrap Europe’s Venture debt Fund IV has reached €183 million - already surpassing its predecessor. Combined with its €190 million Bootstrap 4F Women Backing Women Fund of Funds, the firm has raised over $400 million. The round is reported at $400 m.\n\nWhy it matters:\n💰 Capital keeps following Swiss deep science, this time at $400 m.\n🇨🇭 Switzerland's strength in precision engineering and optics gives its quantum spinouts a real head start.\n🧭 Deep science on a lean capital plan is exactly the Swiss DeepTech we look for at Climb.\n\nhttps://www.startupticker.ch/en/news/bootstrap-europe-has-raised-over-400-million-in-the-past-12-months",
       "link": "https://www.startupticker.ch/en/news/bootstrap-europe-has-raised-over-400-million-in-the-past-12-months",
       "mention": {},
@@ -15,14 +23,6 @@
         "the post states €183 m: is that money received rather than a ceiling or a target, and has the round closed",
         "the post states €190 m: is that money received rather than a ceiling or a target, and has the round closed"
       ]
-    },
-    {
-      "index": 2,
-      "text": "🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters\n\n🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters D Magazine\n\nWhy it matters:\n📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.\n🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.\n🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.\n\nhttps://www.dmagazine.com/business-economy/2026/12/swiss-semiconductor-company-picks-dallas-for-u-s-headquarters/",
-      "link": "https://www.dmagazine.com/business-economy/2026/12/swiss-semiconductor-company-picks-dallas-for-u-s-headquarters/",
-      "mention": {},
-      "needs_check": false,
-      "claims": []
     }
   ]
 }

@@ -1,5 +1,5 @@
 # Climb Ventures Swiss DeepTech shortlist
-_Generated 31 December 2026. 2 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
+_Generated 01 January 2027. 2 stories from the last 10 days, newest published first. Template drafts (set ANTHROPIC_API_KEY for AI-written posts). Pick the ones worth posting; the page at maxime-droux.com/plan builds the Cowork instruction from your picks. Review and edit before posting._
 
 ## Publish with Claude Cowork
 The instruction below schedules whichever posts you name at the end of it (it reads the structured file `digest/posts.json` next to this one). The web page writes that list for you:
@@ -41,7 +41,23 @@ Report what was scheduled and what was held.
 
 The stories themselves are below.
 
-## 1. Round — published 30 December
+## 1. Research — published 31 December
+
+```
+🇨🇭 Empa researchers in Switzerland made wood that glows green with a...
+
+ECOticias.com covers the story. It is another data point in Switzerland's steady deep-tech build-out.
+
+Why it matters:
+📈 Deep technology is where durable, defensible companies get built.
+🇨🇭 Switzerland turns world-class research into companies with unusual consistency.
+🧭 Backing that research early and capital-efficiently is what we do at Climb.
+
+https://www.ecoticias.com/en/empa-glowing-wood-fungus-foxfire-necklace-desarmillaria-tabescens/55003/
+```
+🖼️ **Article image:** none found, grab one from the article page.
+
+## 2. Round — published 30 December
 
 ```
 🇨🇭 Bootstrap Europe has raised over $400 million in the past 12 months
@@ -56,20 +72,4 @@ Why it matters:
 https://www.startupticker.ch/en/news/bootstrap-europe-has-raised-over-400-million-in-the-past-12-months
 ```
 🖼️ **Article image:** https://www.startupticker.ch/assets/images/articles/BootstrapEuropeTeam.jpg
-
-## 2. General — published 22 December
-
-```
-🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters
-
-🇨🇭 Swiss Semiconductor Company Picks Dallas for U.S. Headquarters D Magazine
-
-Why it matters:
-📈 Semiconductors sit under almost every growth market, from AI to defense to mobility.
-🇨🇭 Switzerland punches above its weight in specialised chips and advanced materials.
-🧭 Capital-efficient hardware built on Swiss research is core to the Climb thesis.
-
-https://www.dmagazine.com/business-economy/2026/12/swiss-semiconductor-company-picks-dallas-for-u-s-headquarters/
-```
-🖼️ **Article image:** none found, grab one from the article page.
 
